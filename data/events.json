@@ -1,5 +1,109 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Iran says 'hostile' drone struck fishing boat off Sirik; owner missing",
+    "direction": "Escalating",
+    "description": "Iran's army said a drone struck a fishing boat with three people aboard off the coast of Sirik county, overlooking the Strait of Hormuz, shortly before dawn on November 29. Rescuers found two crew members and took them to hospital in Sirik; the search continued for the boat's owner, Mahmoud Alfteh. Tasnim and Mehr attributed the strike to a US drone, while IRNA's report said only 'hostile' drone. The US did not comment.",
+    "source": "https://english.aawsat.com/world/5346845-iran-says-us-drone-struck-fishing-boat-hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Saudi coalition intercepts Houthi ballistic missile fired at Riyadh",
+    "direction": "Escalating",
+    "description": "Saudi-led coalition spokesman Turki Al-Malki said early November 29: 'Air defences intercepted and destroyed a ballistic missile launched by the Houthi terrorist militia towards Riyadh.' It was the second Houthi missile aimed at the Riyadh region in 24 hours, after a cruise missile was downed on November 28.",
+    "source": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Pakistan sends army troops to Saudi Arabia under Mecca defence pact",
+    "direction": "Escalating",
+    "description": "Pakistan's army held a send-off ceremony for troops deploying to Saudi Arabia, with Defence Minister Khawaja Asif as chief guest and Saudi ambassador Rajeh Tami Albugamy attending. ISPR said the troops will carry out 'assigned responsibilities within Saudi territory' and stressed Pakistan's commitment to protecting the Two Holy Mosques. The military did not disclose troop numbers, duties or locations. The deployment came a day after Pakistan hosted the Makkah Alliance's defence committee as Houthi attacks on Saudi Arabia intensify.",
+    "source": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+    "actor": "Pakistan|Saudi Arabia"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "WaPo: Iran used Starlink to coordinate attacks on US forces",
+    "direction": "Neutral",
+    "description": "The Washington Post, citing four people familiar with the matter, reported that Iranian forces used SpaceX's Starlink network in March for command-and-control communications and to guide one-way attack drones against US forces, per a classified CENTCOM update given to Defense Secretary Pete Hegseth. SpaceX tightened restrictions after the March 1 Iranian drone attack in Kuwait that killed six US service members; the report did not establish Starlink's use in that strike. The Pentagon said it 'is not aware of the report' and declined to confirm.",
+    "source": "https://www.usnews.com/news/world/articles/2026-11-28/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Mokhber warns Iraq not to become 'tool' of Trump over border closures",
+    "direction": "Escalating",
+    "description": "Mohammad Mokhber, adviser to Supreme Leader Mojtaba Khamenei, posted on X that Baghdad must 'remain vigilant on the issue of borders so that it does not become a tool of the enemies of Islam or give in to the policies of the criminal Trump.' Iraq shut two more crossings on November 26, including a Kurdistan Regional Government crossing with Iran, under PM Ali al-Zaidi's anti-smuggling drive. Washington had asked Baghdad to keep only two crossings with Iran open, cutting one of Iran's main trade routes under the naval blockade.",
+    "source": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Iraqi security adviser al-Aboudi in Tehran; pledges no attacks from Iraq",
+    "direction": "De-escalating",
+    "description": "Iraqi national security adviser Qassem al-Aboudi met Iranian security chief Mohsen Rezaei in Tehran and said Iraq would not let its territory or airspace be used for attacks on Iran or other neighbours. Rezaei said: 'Foreigners must not be allowed to negatively impact Iran-Iraq economic cooperation.' The visit came as Baghdad closes border crossings with Iran under US pressure.",
+    "source": "https://www.arabnews.pk/middle-east/iran-security-chief-warns-against-foreigners-impacting-economic-ties-with-iraq-3008347",
+    "actor": "Iraq|Iran"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Iran's envoy to Pakistan: message exchanges with US have slowed",
+    "direction": "Neutral",
+    "description": "Reza Amiri Moghadam, Iran's ambassador to Pakistan, told CNN that message exchanges with Washington via Pakistan and Qatar have slowed. 'They put forward proposals, and we review them,' he said, warning Iran had 'not been idle over the past year' and the US should expect 'more surprises' if large-scale attacks resume.",
+    "source": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "CENTCOM denies Iranian claims of retaken tankers, USS Lincoln hit",
+    "direction": "Neutral",
+    "description": "US Central Command denied Iranian claims that Iranian commandos retook two US-seized tankers, that Iran struck the USS Abraham Lincoln, and that the US charges ships a $2.5 million Hormuz transit fee. CENTCOM said the Lincoln is back in the United States and that US and partner forces control the Strait of Hormuz.",
+    "source": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+    "actor": "US"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Gunmen kill Sunni cleric Bashir Salahzehi in Sistan-Baluchistan",
+    "direction": "Escalating",
+    "description": "Two gunmen on motorcycles shot dead Sunni cleric Bashir Salahzehi between Malekabad and Shishkan in Sarbaz county, Sistan-Baluchistan, and fled, police said. Tasnim blamed 'mercenaries of the United States and the Zionist regime'; rights group Haalvsh said he was a local IRGC commander. ABNA said he is the third Sunni cleric killed by unidentified attackers in the province this year.",
+    "source": "https://www.arabnews.pk/middle-east/gunmen-shoot-dead-sunni-cleric-in-southeast-iran-3008368",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Saudi strikes wound 15 in Sanaa; Houthi missiles at Riyadh, Al Shuqaiq downed",
+    "direction": "Escalating",
+    "description": "The Houthi health ministry said Saudi-led strikes on Sanaa's Abu Shamla area wounded at least 15 people, including two women, and hit eight houses, three shops and a gas station; a fire broke out at a power plant in Mokha. The coalition said it intercepted a Houthi cruise missile aimed at the Riyadh region and a ballistic missile fired at Al Shuqaiq, site of key desalination and power plants, with no civilian casualties.",
+    "source": "https://www.timesofisrael.com/liveblog-november-28-2026/",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Bahrain summons Lebanese envoy over Beirut cleric's 'judicial massacre' remark",
+    "direction": "Neutral",
+    "description": "Bahrain summoned Lebanese Ambassador Hadi Hashem after Sheikh Ahmad Kabalan, at a November 26 gathering in Beirut's Dahieh, called Bahrain's sentencing of defendants accused of IRGC links, including Sheikh Isa Qassim, a 'judicial massacre.' The UAE condemned the remarks and urged Lebanon to ensure its territory is not used to attack Arab states; Lebanon's Foreign Ministry said the remarks did not reflect official policy.",
+    "source": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Armed men board cargo ship SW Balhaf 64 nm off Yemen",
+    "direction": "Escalating",
+    "description": "UKMTO said armed men boarded the cargo vessel SW Balhaf at 06:30 UTC about 64 nautical miles southwest of Balhaf, Yemen (12°55N, 048°04E). By evening UKMTO said the boarders had left, the crew was safe and the ship had resumed its voyage. No group claimed the boarding.",
+    "source": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-11-25",
+    "title": "ISIS: Iran rapidly building 12,000-acre Behjatabad underground complex",
+    "direction": "Escalating",
+    "description": "The Washington-based Institute for Science and International Security said Vantor satellite imagery shows rapid construction of a tunnel complex at Behjatabad, dug into a mountain about 62 km from both the Esfahan nuclear site and Pickaxe Mountain near Natanz. Work began in December 2025 and sped up through 2026; imagery from November 24 shows it still under construction. The institute said the site 'will likely encompass 12,000 acres' and its purpose is unclear, though a nuclear use cannot be ruled out.",
+    "source": "https://www.iranintl.com/en/202611269924",
+    "actor": "Iran"
+  },
+  {
     "date": "2026-11-28",
     "title": "Iran's Heydari: 'no geographic restrictions' on retaliation",
     "direction": "Escalating",
