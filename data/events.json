@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Baghaei calls seized Starlinks 'lawful spoils', demands Italy explain Kuwait role",
+    "direction": "Escalating",
+    "description": "Iranian Foreign Ministry spokesman Esmaeil Baghaei said Starlink terminals sent into Iran to stir unrest had become \"a form of lawful spoils\" and \"it is up to the party that seized the spoils to decide how to use them.\" On the Nov 26 Kuwait drone strike that killed two Rheinmetall Italia technicians, he said \"Italy must explain what its nationals are doing at a base that is being used to strike Iran\" and suggested a false-flag operation.",
+    "source": "https://www.iranintl.com/en/liveblog/202611214578",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "CENTCOM destroys IRGC drone boat trying to lay Hormuz mines",
+    "direction": "Escalating",
+    "description": "US Central Command said a US military aircraft fired a precision munition at an Iranian unmanned surface vessel launched by the IRGC that was \"attempting to lay sea mines in the Strait of Hormuz,\" destroying it \"before any sea mines were laid.\" CENTCOM said key shipping routes remained clear.",
+    "source": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-30-2026",
+    "actor": "US"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "IRGC claims 2 more tankers hit mines, one north of Khasab",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said via Tasnim that two \"violating tankers\" using the \"illegal and fake southern route\" of the Strait of Hormuz struck naval mines, exploded and caught fire. One, carrying more than 2 million barrels of crude, hit a mine north of Oman's Khasab port; the second was struck in the eastern strait while exiting. No ship owner or maritime agency confirmed the incidents.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/2-oil-tankers-hit-naval-mines-in-strait-of-hormuz-iranian-media-says/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Rezaei tells CNN Iran will hit US data centers if war resumes",
+    "direction": "Escalating",
+    "description": "Supreme National Security Council secretary Mohsen Rezaei told CNN Iran would target data centers US companies are building in the Middle East for AI if the war restarts: \"The heart of the US economy is now right under our feet.\" He said Iran had \"prepared ourselves to break the blockade,\" called the US economic blockade an act of war, and said he had left a letter from VP JD Vance unanswered.",
+    "source": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Khamenei orders intelligence overhaul; Majlis opens minister post to non-clerics",
+    "direction": "Neutral",
+    "description": "Parliament speaker Mohammad Baqer Qalibaf said Supreme Leader Mojtaba Khamenei ordered an overhaul of Iran's intelligence system after security breaches. Lawmakers approved the outline of a bill allowing non-clerics with a master's degree and 10+ years of senior experience to head the Intelligence Ministry, vacant since Israel killed minister Esmail Khatib on March 18. The bill goes to the Guardian Council.",
+    "source": "https://www.koreatimes.co.kr/world/20261129/iranian-supreme-leader-orders-intelligence-ministry-overhaul",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Iran's rial breaks 3 million per dollar for first time",
+    "direction": "Neutral",
+    "description": "The rial traded above 3 million to the US dollar on Tehran's open market for the first time, around 3.04 million, versus 2.6 million a week earlier and about 1.15 million a year ago. Central Bank governor Abdolnaser Hemmati blamed US sanctions on Iran's currency exchange center. Treasury Secretary Scott Bessent said on X the collapse reflected regime mismanagement and pledged to keep cutting off Tehran's finances.",
+    "source": "https://www.iranintl.com/en/202611292625",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Eslami: IAEA must condemn US-Israeli strikes before any inspections",
+    "direction": "Escalating",
+    "description": "Atomic Energy Organization of Iran head Mohammad Eslami said the IAEA cannot demand access to attacked Iranian nuclear sites without first condemning the US and Israeli strikes on them, accusing the agency of double standards. The IAEA has had no access to major bombed installations since June 2025 and cannot verify Iran's highly enriched uranium stockpile.",
+    "source": "https://www.tehrantimes.com/news/532678/IAEA-cannot-demand-inspections-while-refusing-to-condemn-attacks",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "SpaceX calls WaPo report of Iranian Starlink use 'false'",
+    "direction": "Neutral",
+    "description": "SpaceX rejected a Washington Post investigation saying Iranian forces used Starlink to coordinate attacks on US forces, saying neither its own review nor the Pentagon found evidence, and demanded a retraction and apology.",
+    "source": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Coalition hits Ras Isa port; Houthis claim 5 strikes, threaten Jeddah",
+    "direction": "Escalating",
+    "description": "After urging civilians to evacuate, the Saudi-led coalition struck 19 Houthi missile and drone targets plus 5 targets at Ras Isa port in Hodeidah, spokesman Turki al-Malki said. Houthi spokesman Yahya Saree claimed five operations against an Al-Ahsa gas plant, a National Guard battalion in Riyadh, an Eastern Province gas station, a radar near Khamis Mushait and Jeddah port, and said \"all enemy Saudi ports along the Red Sea coast will be targeted.\"",
+    "source": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Coalition downs 3 Houthi cruise missiles, hits 16 targets incl. Saada HQ",
+    "direction": "Escalating",
+    "description": "The Saudi-led coalition said it intercepted three Houthi cruise missiles and a drone aimed at Saudi Arabia's western region, then destroyed 16 Houthi military targets in Sanaa, Saada and Amran. Spokesman Turki al-Malki said it destroyed \"a headquarters of Houthi leaders involved in targeting civilians\" in Saada.",
+    "source": "https://sabq.org/en/article/coalition-destroys-16-houthi-military-targets-in-sanaa-saada-and-amran-in",
+    "actor": "Saudi Arabia"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Houthis' al-Mashat outlines Oman-mediated ceasefire terms with Saudis",
+    "direction": "De-escalating",
+    "description": "Houthi Supreme Political Council head Mahdi al-Mashat described an Oman-mediated plan: reopening Sanaa airport and Houthi-held ports in exchange for ending strikes on Saudi airports and ports, and allowing Yemeni oil exports to pay civil servants in exchange for no attacks on Saudi shipping and oil sites. He said Riyadh had not engaged. Coalition spokesman al-Malki said the war could end \"tomorrow\" if the Houthis accepted the existing UN roadmap.",
+    "source": "https://telanganatoday.com/houthis-outline-terms-for-peace",
+    "actor": "Other"
+  },
+  {
     "date": "2026-11-29",
     "title": "Iran says 'hostile' drone struck fishing boat off Sirik; owner missing",
     "direction": "Escalating",
