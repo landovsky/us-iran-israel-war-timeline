@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "IRGC claims 2 more tankers hit mines off Musandam, north of Khasab",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said via Tasnim that two tankers 'exploded after hitting naval mines' early Tuesday east of Musandam and north of Oman's Khasab port while trying to leave the Strait of Hormuz by the southern route Iran deems unauthorized, 'attempting to make the crossing covertly under US military air cover.' The IRGC named no ships, flags or casualties, and no maritime agency or ship owner confirmed the strikes. A day earlier CENTCOM had said primary transit routes 'remain clear of sea mines.'",
+    "source": "https://www.brecorder.com/news/40451531/iran-says-two-tankers-exploded-after-hitting-naval-mines-near-strait-of-hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Netanyahu drops Iran strike plan after US withholds support",
+    "direction": "De-escalating",
+    "description": "Officials from two Middle Eastern countries told AP that Prime Minister Benjamin Netanyahu sought US approval to strike Iran this week, offering to strike alone but asking for US help defending against a counterattack; the Trump administration discouraged it. A regional security official said Israel was 'a step away' from striking, and European officials joined Gulf efforts to stop it over fears of a winter energy price spike. Trump told Axios: 'You have to find out who the (Israeli) government is before you go on a strike against Iran.'",
+    "source": "https://www.ksat.com/news/world/2026/11/30/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say/",
+    "actor": "Israel|US"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Trump and Eisenkot discuss Iran threat in phone call",
+    "direction": "Neutral",
+    "description": "President Donald Trump spoke by phone on Monday night with Gadi Eisenkot, the former IDF chief tasked with forming Israel's next government, about the Iranian threat, Hamas, Gaza and expanding the Abraham Accords. The call came a day after Trump said Israel should not strike Iran before a stable government is formed. Eisenkot has opposed a unilateral Israeli strike without the US.",
+    "source": "https://www.iranintl.com/en/liveblog/202611214578",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Houthi drone hits Khamis Mushait gas plant; Saudis down 2 cruise missiles",
+    "direction": "Escalating",
+    "description": "A Houthi drone struck a civilian gas plant in Khamis Mushait, southwestern Saudi Arabia, on Monday evening, causing a limited fire with no injuries; the plant kept operating, coalition spokesman Turki al-Maliki said. Early Tuesday al-Maliki said air defenses destroyed 2 Houthi cruise missiles aimed at the Riyadh area and 6 drones, warning that 'attempts to target civilians and civilian objects will be met with a firm response.' Yemeni government forces said they carried out 705 strikes on Houthi positions on Monday.",
+    "source": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Tehran starts daily 2-hour power cuts; gas deficit hits 430m m³/day",
+    "direction": "Neutral",
+    "description": "Tehran's electricity distributor announced rolling outages in four two-hour windows across the capital, with high-use customers on smart meters cut remotely if they do not reduce load within 15 minutes, Mehr reported. War damage to four gas-processing plants cut capacity by 230 million m³ a day, of which only about 106 million has been restored, and the government expects a daily gas shortfall of 430 million m³ this winter versus about 300 million in prior years.",
+    "source": "https://www.thenationalnews.com/news/mena/2026/11/30/tehran-plans-daily-power-cuts-as-iran-faces-energy-shortages/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Shoigu tells Pakistan's Munir Russia has offered to mediate US-Iran",
+    "direction": "De-escalating",
+    "description": "Russian Security Council Secretary Sergei Shoigu, meeting Pakistan's Field Marshal Asim Munir in Moscow, said Russia had informed Washington and Tehran of its readiness to help resolve the crisis: 'the Iran issue should be resolved through political and diplomatic means.' He praised 'Pakistan's mediation efforts aimed at stabilizing the situation.' Neither the US nor Iran publicly responded.",
+    "source": "https://tass.com/politics/2227063",
+    "actor": "Russia|Pakistan"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Baghaei likens Bessent to Hitler after Weimar taunt over rial",
+    "direction": "Neutral",
+    "description": "After the rial hit a record 3.03-3.05 million per dollar, Treasury Secretary Scott Bessent posted late Sunday that ordinary Iranians were 'weighing bundles of worthless currency... just like in Weimar Germany' and warned of more closures and seizures over the next two weeks. Foreign Ministry spokesman Esmaeil Baghaei replied on X: 'Hitler, too, took satisfaction in the economic hardship inflicted on the British during Germany's naval blockade,' calling the pressure 'economic terrorism.'",
+    "source": "https://au.finance.yahoo.com/news/us-treasury-secretary-likens-irans-105014806.html",
+    "actor": "Iran|US"
+  },
+  {
     "date": "2026-11-30",
     "title": "Baghaei calls seized Starlinks 'lawful spoils', demands Italy explain Kuwait role",
     "direction": "Escalating",
