@@ -1,9 +1,97 @@
 [
   {
-    "date": "2026-12-01",
-    "title": "IRGC claims 2 more tankers hit mines off Musandam, north of Khasab",
+    "date": "2026-12-02",
+    "title": "IRGC claims 2 more tankers ablaze after mine strikes in Hormuz",
     "direction": "Escalating",
-    "description": "The IRGC Navy said via Tasnim that two tankers 'exploded after hitting naval mines' early Tuesday east of Musandam and north of Oman's Khasab port while trying to leave the Strait of Hormuz by the southern route Iran deems unauthorized, 'attempting to make the crossing covertly under US military air cover.' The IRGC named no ships, flags or casualties, and no maritime agency or ship owner confirmed the strikes. A day earlier CENTCOM had said primary transit routes 'remain clear of sea mines.'",
+    "description": "The IRGC Navy said via IRIB on Wednesday that two 'offending' oil tankers exploded and caught fire after hitting naval mines on Tuesday night, one near Oman's Khasab port and one in the eastern Strait of Hormuz. It warned of 'serious consequences' for ships using routes Tehran calls unauthorized. The IRGC named no vessels, and no maritime agency confirmed the strikes. The claim brings the IRGC's total to 5 tankers in about 24 hours.",
+    "source": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Saudi coalition destroys 2 Houthi ballistic missile launchers",
+    "direction": "Escalating",
+    "description": "Coalition spokesman Maj. Gen. Turki al-Maliki said early Wednesday that coalition forces destroyed two Houthi ballistic missile launchers in Yemen, preventing what he called an imminent attack, and posted footage on X. Houthi spokesman Yahya Saree said Saudi warplanes had carried out 66 air and missile strikes on Sanaa and several governorates in the previous 24 hours.",
+    "source": "https://tribune.com.pk/story/2643470/saudi-led-coalition-says-it-destroyed-two-ballistic-missile-launchers-in-yemen",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Trump: US 'not looking for an agreement' with Iran",
+    "direction": "Escalating",
+    "description": "At a signing with Azerbaijan's President Ilham Aliyev, Trump said 'We don't think we need an agreement any longer' and 'We're not looking for an agreement in any way, shape or form.' He said the naval blockade of Iranian ports would continue 'as long as we need,' that the US would be 'OK' if Congress declines further war funding, and that he is not seeking leadership change in Iran. He named Pickaxe Mountain, a suspected nuclear site, as the target of any new US strike.",
+    "source": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Ghalibaf: no Gulf oil exports if Iran can't export; IRGC vows to break blockade",
+    "direction": "Escalating",
+    "description": "Parliament speaker and chief negotiator Mohammad Bagher Ghalibaf said Hormuz stays closed until the US lifts its blockade: 'If we are not going to export oil in the Persian Gulf, nobody else can export oil either.' He called the blockade a 'form of war' but said Iran would 'never be the first to launch a preemptive war.' IRGC naval official Ali Mohammadi told Fars that Iran has 'clear, specific' plans to break the blockade, which 'may be pursued directly or indirectly.'",
+    "source": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Guterres calls US-Israeli attack on Iran a 'clear miscalculation'",
+    "direction": "Neutral",
+    "description": "UN Secretary-General Antonio Guterres told the Reuters NEXT conference in New York: 'I think that the attack on Iran was a clear miscalculation and should not have ... taken place.' He said he still sees prospects for a US-Iran deal, and called Iran's shipping restrictions and strikes on its neighbours 'unacceptable.' He said the war's costs were hurting developing economies.",
+    "source": "https://www.brecorder.com/news/40451671/un-chief-terms-trump-attack-on-iran-miscalculation",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Qatar says it is still working to revive stalled US-Iran talks",
+    "direction": "De-escalating",
+    "description": "Qatari Foreign Ministry spokesman Ibrahim Al Hashmi said 'there are ongoing communications among all parties aimed at reviving the negotiation process,' but gave no timetable and said 'mediation is a long, arduous and difficult road.' Qatar and Pakistan have led mediation since the April ceasefire. Al Hashmi spoke hours before Trump said the US no longer needs a deal.",
+    "source": "https://www.anews.com.tr/middle-east/2026/12/01/qatar-says-continuing-mediation-efforts-to-revive-stalled-talks-between-us-iran",
+    "actor": "Qatar"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Saudi Arabia and Qatar sign defence cooperation agreement",
+    "direction": "Neutral",
+    "description": "Saudi Defence Minister Prince Khalid bin Salman and Qatar's Defence Minister Sheikh Saoud bin Abdulrahman Al Thani signed a defence cooperation agreement in Riyadh. Neither side disclosed its terms. The deal comes days after Pakistan began deploying troops to Saudi Arabia under the Saudi-Pakistan-Turkey mutual defence pact, as the Houthis step up attacks on the kingdom.",
+    "source": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
+    "actor": "Saudi Arabia|Qatar"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Houthi missiles kill 60 Yemeni soldiers at Saudi border village",
+    "direction": "Escalating",
+    "description": "Three Yemeni military sources told AFP that three Houthi missiles struck a Saudi-commanded Yemeni army unit overnight in Al-Thuwaylah, a village in southern Saudi Arabia, killing 60 soldiers and wounding more than 150. The wounded were taken to hospitals in Asir province. The unit had moved from Bab el-Mandeb, which the Houthis have since seized, to Aden and then into Saudi Arabia. Riyadh has not commented.",
+    "source": "https://today.lorientlejour.com/article/1556181/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-say",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Saudi Arabia intercepts Houthi ballistic missile over Jazan, 11 drones",
+    "direction": "Escalating",
+    "description": "Coalition spokesman Turki al-Maliki said Saudi air defenses intercepted a Houthi ballistic missile aimed at the Jazan region and, in two statements, 11 drones over the Eastern Province. He reported no casualties or damage. The Yemeni army said it carried out 576 strikes on Houthi positions under Operation 'Dawn of Yemen', killing or wounding 78 commanders and fighters.",
+    "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-ballistic-missile-headed-toward-southwestern-kingdom/4144649",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "UN rights office finds Israel committed war crimes in Lebanon",
+    "direction": "Neutral",
+    "description": "An OHCHR report based on more than 350 interviews found reasonable grounds to believe Israel committed war crimes in Lebanon since March 2026, and that its forced transfer of civilians, unlawful killings and 'persecution against the Shia religious group' may be crimes against humanity. It found no military necessity for destroying 60 villages and 23,000 homes. It also found that Hezbollah attacks on Israeli towns from March 2 to April 16 were war crimes. Volker Türk said Israel used 'scorched-earth tactics' to 'collectively punish an entire civilian population'; Israel's Foreign Ministry called the report 'biased'.",
+    "source": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Lebanon sends Hezbollah explosives case to top court; soldier dies in protests",
+    "direction": "Escalating",
+    "description": "Lebanon's cabinet, chaired by President Joseph Aoun, referred the October seizure of half a tonne of Hezbollah explosives at Dahr al-Baidar to the Judicial Council, whose rulings cannot be appealed. Two Hezbollah-affiliated ministers walked out. Hezbollah called it 'a decision of discord' and 'American-Israeli' in its aims. Its supporters blocked Beirut roads, including the airport road, with burning tyres. A soldier died after being hit by a car during the unrest, and PM Nawaf Salam vowed justice. The US embassy called the referral 'an important step'.",
+    "source": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "IRGC claims 3 tankers hit mines off Musandam on Tuesday",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said via Tasnim that two tankers 'exploded after hitting naval mines' early Tuesday east of Musandam and north of Oman's Khasab port while trying to leave the Strait of Hormuz by the southern route Iran deems unauthorized, 'attempting to make the crossing covertly under US military air cover.' The IRGC named no ships, flags or casualties, and no maritime agency or ship owner confirmed the strikes. A day earlier CENTCOM had said primary transit routes 'remain clear of sea mines.' Later on Tuesday the IRGC said a third tanker caught fire after striking a mine north of the Musandam Peninsula, also on a route Iran deems unauthorized. Brent rose nearly 4% to about $93 a barrel.",
     "source": "https://www.brecorder.com/news/40451531/iran-says-two-tankers-exploded-after-hitting-naval-mines-near-strait-of-hormuz",
     "actor": "Iran"
   },
