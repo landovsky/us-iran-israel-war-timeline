@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Saudis intercept 2 Houthi ballistic missiles aimed at Eastern Province",
+    "direction": "Escalating",
+    "description": "Saudi-led coalition spokesman Maj. Gen. Turki al-Maliki said air defences destroyed two Houthi ballistic missiles launched towards Saudi Arabia's Eastern Province. Maliki said separately that a Houthi projectile struck a power plant in the Jazan region, with no casualties reported, and warned the coalition would respond.",
+    "source": "https://tribune.com.pk/story/2646003/saudi-led-coalition-air-defences-destroy-two-houthi-ballistic-missiles-launched-towards-east",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "IRGC claims 4 tankers ablaze, declares 'new phase' of Hormuz control",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said four oil tankers caught fire on Wednesday afternoon: two exploded during ship-to-ship crude transfers in the eastern Strait of Hormuz and two hit naval mines in the western sector. It said two were supertankers under US military protection using 'unauthorised' routes, and announced a 'new phase of management, intelligent monitoring, and control of maritime traffic'. Reuters could not verify the claim; CENTCOM said on Sunday that the main transit routes 'remain clear' of mines.",
+    "source": "https://www.yahoo.com/news/articles/iran-says-oil-tankers-fire-182239338.html",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Tanker LILAC sinks off Djibouti after projectile strike; 4 crew missing",
+    "direction": "Escalating",
+    "description": "UKMTO said an unknown projectile hit the Dominica-flagged oil/chemical tanker LILAC 33 nautical miles northeast of Djibouti, causing major damage, and the ship sank. A passing sailing yacht rescued 19 of the 23 crew; four are missing. The vessel is owned by Saudi Arabia's Bakri Group. No group claimed the attack, but analysts said it fits the Houthi target profile. It was the first confirmed merchant-ship attack in the Red Sea zone since August.",
+    "source": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Drones hit 2 tankers near Basra; Iraq condemns 'violation of sovereignty'",
+    "direction": "Escalating",
+    "description": "Drones struck two foreign tankers loading petroleum products 7-8 km west of Iraq's Basra port. One caught fire at the stern, and both crews were evacuated without casualties. Oil Ministry sources said a third tanker carrying Iraqi crude was targeted more than 100 nautical miles offshore. Baghdad said vessels contracted by state marketer SOMO were hit and called the attacks a serious violation of Iraq's sovereignty. A day earlier, a drone hit the tanker Pure Point at the same port.",
+    "source": "https://www.al-monitor.com/originals/2026/12/two-oil-tankers-hit-drones-near-iraqs-basra-port-third-targeted-further-offshore",
+    "actor": "Iraq|Other"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "UKMTO: tanker hit off Ras al-Khafji, another struck leaving Hormuz",
+    "direction": "Escalating",
+    "description": "UKMTO said an unknown projectile struck a tanker about 96 nautical miles east of Saudi Arabia's Ras al-Khafji, hitting the port quarter and starting an engine-room fire. That evening a second unnamed tanker leaving the Strait of Hormuz was hit; its crew was safe. The Financial Times counted at least nine vessels attacked in and around Hormuz between Dec 13 and 16.",
+    "source": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Iranian army strategist warns of pre-emptive strikes on US blockade ships",
+    "direction": "Escalating",
+    "description": "Ahmadreza Pourdastan, head of the Iranian army's Strategic Studies Center, told SNN that Iran could soon launch pre-emptive operations against US vessels enforcing the blockade of Iran's southern ports. He said no ship may transit Hormuz without Iran's authorisation.",
+    "source": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Pezeshkian forms 'economic war council'; says Iran will 'never bow' to US",
+    "direction": "Neutral",
+    "description": "Speaking to investors in Shiraz, President Masoud Pezeshkian announced an economic war council and wider powers for provincial governors to counter sanctions and the US blockade: 'We have established an economic war council and will not allow the enemy to paralyse the country.' He said the US 'is now willing to engage in dialogue... but we will never bow to them.' Year-on-year inflation is at 91%.",
+    "source": "https://www.trtworld.com/article/267ab61c399f",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Bessent says Iranian regime is 'dead', urges cutting 'head off the snake'",
+    "direction": "Escalating",
+    "description": "At the America Business Forum in Florida, US Treasury Secretary Scott Bessent said 'This regime is dead, but now they know it' and 'this is the time to cut the head off the Iranian snake.' The State Department said the same day that Operation Economic Outcast was choking off Iran's funding for proxies.",
+    "source": "https://www.iranintl.com/en/liveblog/202612126297",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Iran asks households to cap heating at 18-20°C as gas deficit deepens",
+    "direction": "Neutral",
+    "description": "Deputy Energy Minister Mostafa Rajabi Mashhadi urged households to keep indoor temperatures at 18-20°C so power plants keep their gas supply and daily household power cuts stay at two hours. Some industrial parks face electricity cuts of up to three days a week. The government says war damage knocked out about 230 million m³/day of gas capacity, of which at least 100 million has been restored. Schools in Tehran and most provinces are online until Dec 21.",
+    "source": "https://www.newarab.com/news/iran-gas-shortage-hits-industrial-users-heating-demand-rises",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Saudis down Houthi cruise missile at Riyadh; Houthis say Saudi strike kills 15",
+    "direction": "Escalating",
+    "description": "Saudi Arabia said it intercepted a Houthi cruise missile fired towards Riyadh. The Houthi health ministry said a Saudi airstrike on tents of Bedouins and displaced people in Beit al-Haidari, Dhaleh governorate, killed at least 15, including 9 children and 5 women; AFP could not verify the toll. The Houthis also reported overnight strikes on Sanaa, Mokha, Hazm and Taiz.",
+    "source": "https://www.wsls.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Rezaei: forces ordered to break US blockade; 7 written conditions for talks",
+    "direction": "Escalating",
+    "description": "Supreme National Security Council secretary Mohsen Rezaei said the General Staff had issued the first order of a phased operation to break the US naval blockade, directing forces to strike US warships that come within a set distance of Iranian vessels. He said Hormuz stays closed and talks will not resume until Washington accepts seven conditions 'directly, clearly and in writing', including sanctions relief, release of frozen assets, war compensation and guarantees against attack. He also vowed immediate strikes on any base used to launch attacks on Iran.",
+    "source": "https://tasnimnews.ir/en/news/2026/12/15/3773074/snsc-chief-iran-begins-breaking-us-imposed-blockade",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Iraq PM dissolves 3 Kataib Hezbollah brigades, sets 72-hour deadline",
+    "direction": "De-escalating",
+    "description": "Prime Minister Ali al-Zaidi ordered the PMF al-Jazira command and the 45th, 46th and 47th brigades linked to Kataib Hezbollah dissolved. Fighters must report to designated camps within 72 hours and hand over all weapons and equipment. The order came after the militia refused to leave its Jurf al-Sakhar stronghold, where about 2,000 fighters remain. Kataib Hezbollah called the decision 'impulsive' but urged restraint.",
+    "source": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "IRGC claims seizure of third US Corsair drone boat in Hormuz",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said it captured a US Corsair autonomous surface vessel, serial number 307, at dawn. It said the craft was escorting ships through an unauthorised southern route and that 'The Strait of Hormuz is fully under the IRGC control.' The US did not confirm the seizure. CENTCOM had denied an earlier IRGC claim, made on Dec 5, to have captured a Corsair.",
+    "source": "https://gulfnews.com/world/mena/irans-irgc-says-it-seized-a-third-us-drone-boat-in-hormuz-the-us-hasnt-confirmed-it-1.500785558",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "IRGC claims 2 tankers hit mines north of Khasab",
+    "direction": "Escalating",
+    "description": "The IRGC said two oil tankers caught fire overnight after striking naval mines north of Oman's Khasab port, east of the Strait of Hormuz, accusing them of using 'unauthorized routes.' It told shippers not to rely on CENTCOM guarantees: 'America is not providing maritime security.' On Dec 14, Qatar's QGTC said its jointly owned LNG carrier Al-Kharsaah was hit by an unidentified object in the strait.",
+    "source": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Trump says he will decide on Iran at Eisenkot meeting",
+    "direction": "Neutral",
+    "description": "Asked whether he would decide on Iran when he meets Israeli PM Gadi Eisenkot at Mar-a-Lago next week, Trump said 'I would say yes,' and called Eisenkot's Iran policy 'not much different' from Netanyahu's. A day earlier he said renewed strikes were up to Israel, adding that Iran has 'not a lot of missiles left.' Eisenkot replaced Netanyahu on Dec 10.",
+    "source": "https://www.breitbart.com/politics/2026/12/15/trump-signals-iran-decision-in-talks-with-gadi-eisenkot-says-his-policy-not-much-different-from-netanyahus/",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Houthis claim 6 attacks on Saudi Arabia incl. Riyadh, Jeddah, Jubail",
+    "direction": "Escalating",
+    "description": "Houthi spokesman Yahya Saree claimed strikes on a Riyadh skyscraper, oil refinery and power station, Jeddah port, a Jubail petrochemical company and a military camp in Jazan. Saudi Arabia said it intercepted one ballistic missile and six drones, four of them aimed at Riyadh, with no casualties. The Houthi health ministry said Saudi strikes killed six at a gas station in Saada and four, including three children, at a home in Taiz.",
+    "source": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Israel strikes Nabatieh, Baalbek and Beqaa despite Lebanon ceasefire",
+    "direction": "Escalating",
+    "description": "Israel carried out two airstrikes on Kfar Tibnit in Nabatieh within an hour and two on the Shmustar heights near Baalbek, and shelled al-Mansouri near Tyre. The IDF said it hit underground Hezbollah weapons infrastructure in the Beqaa and acknowledged one site was in a civilian area. No casualties were reported. Hezbollah supporters protested in Beirut for the 15th day against the referral of the group's explosives case to the Judicial Council.",
+    "source": "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces",
+    "actor": "Israel"
+  },
+  {
     "date": "2026-12-02",
     "title": "IRGC claims 2 more tankers ablaze after mine strikes in Hormuz",
     "direction": "Escalating",
