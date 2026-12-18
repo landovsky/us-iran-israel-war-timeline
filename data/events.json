@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Miliband convenes Berlin talks with Europeans, Saudis, Turkey on Iran",
+    "direction": "De-escalating",
+    "description": "UK Foreign Secretary Ed Miliband travelled to Berlin to meet his counterparts from France, Germany and Italy, together with the foreign ministers of Saudi Arabia, Pakistan, Egypt and Turkey. The talks aimed at a diplomatic end to the conflict and safe navigation through the Strait of Hormuz. The Foreign Office said Miliband would 'increase diplomatic pressure on Iran, bring an end to hostilities and secure lasting regional stability'.",
+    "source": "https://www.usnews.com/news/world/articles/2026-12-17/britains-miliband-to-visit-berlin-on-friday-for-iran-talks",
+    "actor": "UK"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Record 8 tankers hit in 24 hours, incl. 3 off Fujairah",
+    "direction": "Escalating",
+    "description": "Maritime security sources told Reuters that Iran hit at least eight oil tankers across the region in 24 hours, the most in a single day since the war began; six were carrying crude. Off Fujairah, drones struck the Marshall Islands-flagged Ocean Loyalty (four drones, one sailor injured), the Liberia-flagged Plata Singapore and the Antigua-flagged Mooni during a ship-to-ship transfer. Kpler identified the tanker hit off Ras al-Khafji as the Mulberry, which had loaded about 2 million barrels at Basra; three of its crew are missing. Brent closed about 4% higher, just under $90.",
+    "source": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Araqchi: messages exchanged but 'no serious negotiation' with US",
+    "direction": "Escalating",
+    "description": "Foreign Minister Abbas Araqchi told state TV that Iran and the US had exchanged messages but that no serious negotiation process was under way. He blamed US reliance on sanctions, 'in which they will soon be disappointed', and 'confusion in the White House'. He warned that 'if the situation becomes more intense, our conditions for negotiations will change'.",
+    "source": "https://www.arabnews.pk/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3010336",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Kataib Hezbollah withdraws from Jurf al-Sakhr; Iraq seizes 181 drones, missiles",
+    "direction": "De-escalating",
+    "description": "After the army's 9th Armoured Division and five combat brigades surrounded Jurf al-Sakhr in Babil province, Kataib Hezbollah fighters began leaving ahead of the Friday deadline; state media said about 80 also left positions in Anbar and al-Qaim. PM al-Zaidi's spokesman Saad Maan said the withdrawal from the district was complete, and security forces seized 181 drones, missiles and other equipment. National Security Adviser Qasim al-Aboudi said: 'There will be no conflict or clash between the government and Kataib Hezbollah.' The group itself had not confirmed the pullout by Thursday evening.",
+    "source": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Hezbollah rejects US 'Lebanon Sovereignty Initiative' on disarmament",
+    "direction": "Escalating",
+    "description": "Hezbollah rejected in its entirety a US plan, circulated on Dec 12, inviting 12 states including France, Germany, the UK, Saudi Arabia, the UAE and Qatar to send civilian staff to verify its disarmament in southern Lebanon without UN Security Council approval. It said any force deployed outside Resolution 1701 'will constitute an occupation force rejected by our people', and called the text 'drafted in the language of Rubio'. A signing ceremony was expected about two weeks after the draft circulated.",
+    "source": "https://thedefensepost.com/2026/12/17/hezbollah-rejects-us-plan/",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "UN Security Council unanimously renews Golan UNDOF force for 6 months",
+    "direction": "Neutral",
+    "description": "The UN Security Council unanimously adopted a US- and Russian-sponsored resolution extending the UN Disengagement Observer Force on the Golan for six months, a day after Israeli artillery killed four of its Nepalese peacekeepers. Syria's UN ambassador Ibrahim Olabi said Israel called the strike a mistake but that its actions in Syria 'came from policy, not error'. Separately, the IDF halted all artillery and mortar fire on the Syrian and Lebanese fronts pending an initial investigation.",
+    "source": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Iran's half-year GDP shrinks 10.8%; exports down 38.3%",
+    "direction": "Neutral",
+    "description": "Iran's Statistical Centre said GDP contracted 10.8% in the first half of the Iranian year (to Sep 22), and 4.0% excluding oil, after a 10.1% drop in the first quarter. Exports of goods and services fell 38.3%, driven by lower oil production and exports, and services shrank 3.8% due to disrupted air and sea transport. At market prices the decline reached 11.6%.",
+    "source": "https://english.alarabiya.net/News/middle-east/2026/12/17/iran-s-halfyear-gdp-contracts-108-percent-amid-war-with-us-statistics-center",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Israel signs $5bn deal to supply Germany with precision missiles",
+    "direction": "Neutral",
+    "description": "Israel's Defence Ministry signed a deal worth about $5 billion in Koblenz to supply Germany with surface-to-surface precision missiles with a range of up to 150 km, fired from the EuroPULS launcher. It combines a $955 million government-to-government contract with a $4 billion commercial contract between Elbit Systems, Diehl Defence and the German Defence Ministry to build a production line in Germany. Israel called it one of its largest-ever defence exports.",
+    "source": "https://www.euronews.com/2026/12/17/israel-signs-47-billion-deal-to-supply-germany-with-missiles",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Israeli shell kills 4 Nepalese UN peacekeepers in southern Syria",
+    "direction": "Escalating",
+    "description": "An Israeli reserve artillery battery's shell 'deviated from its intended target' and hit a permanent UNDOF position near Mount Hermon in the Israeli-held zone of southern Syria. UN peacekeeping chief Jean-Pierre Lacroix put the toll at four Nepalese peacekeepers killed, with 11 receiving treatment. PM Gadi Eisenkot ordered an investigation and Foreign Minister Yair Lapid called Nepal's foreign minister. Syria called it 'a blatant assault on the sanctity of United Nations premises'.",
+    "source": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Canada links Iran to Toronto consulate and synagogue shootings",
+    "direction": "Escalating",
+    "description": "CSIS director Dan Rogers said drive-by shootings at Toronto synagogues, Jewish businesses and the US consulate since March 'bear the hallmarks of Iranian tradecraft', and that an individual working for Iran's Ministry of Intelligence had been stopped from carrying out lethal attacks. PM Mark Carney said: 'My message to Iran is that Canada will defend its people,' and vowed to 'hold Iran, the Islamic Regime to account'. Neither official released evidence.",
+    "source": "https://www.france24.com/en/live-news/20261216-canada-accuses-iran-in-attacks-on-us-consulate-jewish-community",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Iran demands compensation from 5 Arab states, says it is 'in a state of war'",
+    "direction": "Escalating",
+    "description": "Foreign Ministry spokesman Esmail Baghaei said on state TV: 'The Americans have said at least 14 times that five Arab countries participated in attacks against Iran... they must pay compensation.' In April Iran named them as Saudi Arabia, the UAE, Bahrain, Qatar and Jordan. Baghaei rejected the idea that the situation is 'neither war nor peace', called the US naval blockade 'an act of war', and warned of action against any country taking part in it.",
+    "source": "https://tafs.uz/en/2026/12/17/iran-demanded-compensation-from-five-arab-countries-and-warned-of-retaliatory-measures-against-participants-in-the-naval-blockade",
+    "actor": "Iran"
+  },
+  {
     "date": "2026-12-17",
     "title": "Saudis intercept 2 Houthi ballistic missiles aimed at Eastern Province",
     "direction": "Escalating",
