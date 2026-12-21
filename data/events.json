@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Car blast west of Tehran kills 2; Iranian media call it assassination",
+    "direction": "Escalating",
+    "description": "A natural-gas-powered Nissan pickup exploded around 8:30 a.m. local time in Amirabad, Safadasht, in Malard County west of Tehran, killing two men and setting a nearby car on fire. Iranian agencies described the dead as the manager and driver of a 'knowledge-based' technology company, and state media said an initial assessment pointed to a 'targeted assassination.' The Malard governor said 'we cannot yet say with certainty that the incident was security-related.' The Basij chief said 'the assassination of scientists will not stop Iran's progress,' without naming a culprit.",
+    "source": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Over 150,000 rally for Hezbollah in Beirut; 2 shot dead afterward",
+    "direction": "Escalating",
+    "description": "Hezbollah staged its largest anti-government rally in weeks in central Beirut; a security source told AFP more than 150,000 attended. The rally demanded that the government reverse decisions outlawing Hezbollah's military activity and prosecuting weapons smugglers. Hezbollah's leader said the protest movement has 'no limits' and called for the expulsion of the US ambassador; Lebanon's presidency rejected his claims of foreign pressure. Unidentified gunfire as the crowd dispersed killed 2 people, and the army arrested the shooter.",
+    "source": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-20-2026",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Houthi drone hits Jeddah gas firm; Houthis claim pipeline, Jizan port strikes",
+    "direction": "Escalating",
+    "description": "The Saudi-led coalition said a Houthi drone struck the Khazeen gas company in Jeddah, a subsidiary of GASCO, and promised a 'firm response.' Houthi spokesman Yahya Sarea claimed 3 operations: on pumping station No. 5 of the East-West oil pipeline in the Riyadh region, on Jizan port, and on the GASCO facility. Riyadh did not respond to the pipeline claim. The pipeline carries about 4 million barrels a day of Saudi crude to Yanbu, bypassing Hormuz.",
+    "source": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "4 ships hit: 2 in Hormuz, 2 tankers off Iraq's Al Faw",
+    "direction": "Escalating",
+    "description": "UKMTO said a bulk carrier transiting the Strait of Hormuz was hit on the starboard quarter by an unknown projectile at 21:45 and caught fire. At 23:15 a tanker was hit on the bow, and its fire was put out with no casualties. Earlier, at 13:55, a drone hit the funnel of the tanker SHT2 in a ship-to-ship transfer zone 22.5 nm south of Al Faw in Iraqi waters, and debris fell on the nearby tanker OPHELIA1. No one claimed the attacks.",
+    "source": "https://www.seatrade-maritime.com/security/four-vessels-struck-off-iraq-and-in-strait-of-hormuz",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Rubio: 'No' closer to ending war; Hormuz flows at 80%",
+    "direction": "Neutral",
+    "description": "Asked on Fox News whether the US was closer to resolving the Iran conflict, Secretary of State Marco Rubio said 'No.' He said energy flows through Hormuz were restored to 80%: 'The only oil that's not getting out of the Middle East right now is Iranian oil.' He conceded that Iran still fires on shipping 'every night or every couple nights.' CENTCOM said US forces have diverted 174 commercial vessels and disabled 7 that tried to break the blockade, and let 122 through on humanitarian grounds.",
+    "source": "https://deccanchronicle.com/west-asia/us-diverts-174-ships-disables-seven-over-iran-blockade-violations-2015934",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Iran orders third nationwide shutdown this month for Dec 22",
+    "direction": "Neutral",
+    "description": "Iran's cabinet ordered all government offices and state-run centres across the country to close on Tuesday, December 22, to conserve fuel. It is the third nationwide closure in December. Online classes were also suspended, and some provinces are scheduling lessons around rolling blackouts as electricity shortages worsen.",
+    "source": "https://www.iranintl.com/en/202612206043",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Netanyahu cancels Iran 'national-security statement' 15 minutes before airing",
+    "direction": "Neutral",
+    "description": "Opposition leader Benjamin Netanyahu announced at 2:14 p.m. that he would give an 'important national-security statement' on Iran at 6 p.m. Likud called it off about 15 minutes before it was due, without giving a reason, and said it would come at 'another time.' The announcement came two days before Prime Minister Gadi Eisenkot's Mar-a-Lago meeting with Trump, and amid Netanyahu's street campaign against the new government, which turned into riots in Tel Aviv the night before.",
+    "source": "https://www.jfeed.com/news-israel/netanyahu-postpones-iran-statement",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Houthis declare Jeddah, all Saudi Red Sea ports targets after Ras Isa strike",
+    "direction": "Escalating",
+    "description": "Houthi spokesman Yahya Sarea said Saudi Red Sea ports, including Jeddah, 'will be a target for our forces.' He told port workers to leave and shipping firms to 'immediately withdraw their vessels.' The threat was retaliation for coalition action at the Houthi-held oil port of Ras Isa in Hodeidah, against 3 vessels it accused of smuggling. The coalition said it intercepted a cruise missile and a drone fired toward Riyadh. Houthi health officials said Saudi strikes north of Sanaa killed 10 and wounded 33.",
+    "source": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "IRGC claims 4 tankers exploded in Hormuz; Iran bans navigation overnight",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said via state broadcaster IRIB that 4 oil tankers exploded and caught fire in the Strait of Hormuz within hours. It said 2 hit naval mines and 2 were struck during ship-to-ship crude transfers. No maritime authority confirmed the claim. Iran declared a temporary navigation ban in the strait from the evening of December 19 to the morning of December 20, citing a red marine weather warning. The Washington Institute counted at least 23 Iranian attacks on shipping in December, after 33 in all of November.",
+    "source": "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Israeli drone kills 2 Hezbollah members in Jezzine, first deadly strike in weeks",
+    "direction": "Escalating",
+    "description": "The IDF said a drone strike in Al-Damashqiya, Jezzine district, killed 2 Hezbollah operatives heading toward its buffer zone, calling them a 'threat' to its forces. It said it remains committed to the ceasefire. Lebanon's NNA said a Hezbollah-linked health team recovered 2 bodies on December 19 from a car hit on the Jarmaq–Aishiyeh road. It was the first deadly Israeli attack in the area in about 6 weeks, and came the same day the UN voted to wind down UNIFIL.",
+    "source": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+    "actor": "Israel"
+  },
+  {
     "date": "2026-12-19",
     "title": "Iran says it seized nearly 500 smuggled weapons, blames US",
     "direction": "Escalating",
