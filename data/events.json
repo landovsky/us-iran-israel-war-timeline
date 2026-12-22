@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Rezaei vows 'painful revenge' as bodies of 3 Iranians return from Iraq",
+    "direction": "Escalating",
+    "description": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, wrote on X that adversaries had turned to 'hasty assassinations' after battlefield setbacks and that 'painful revenge awaits them.' State media showed the bodies of the three Iranians killed in Monday's strike in Iraq's Dhi Qar province arriving through the Shalamcheh border crossing. A day earlier, lawmaker Mojtaba Zarei urged plans 'for retribution against Trump and Netanyahu.'",
+    "source": "https://www.iranintl.com/en/liveblog/202612126297",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "US drone strike in Iraq kills Kataib Hezbollah commander, 3 Iranians",
+    "direction": "Escalating",
+    "description": "A drone hit a car on the Baghdad-Basra highway in Dhi Qar province, killing four people and injuring the driver. Iran's consul general in Basra confirmed three Iranian dead; Arabic media named the fourth as senior Kataib Hezbollah commander Abu Saleh al-Halfi. A US official told Axios that the US had targeted 'Iranian elements'; CENTCOM did not comment. Prime Minister Ali al-Zaidi's office called the strike a 'flagrant violation' and ordered an investigation.",
+    "source": "https://thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "IRGC fires missiles at US Patriot site in Kuwait, alleging failed Jask raid",
+    "direction": "Escalating",
+    "description": "The IRGC said it fired surface-to-surface missiles at a US Patriot system at Ali Al Salem Air Base, in retaliation for what it called a failed US attack and incursion near Jask on the Gulf of Oman. Kuwait's army said its air defences were 'countering enemy missile and drone attacks' and sirens sounded nationwide. Kuwait reported no casualties or damage and did not confirm a hit. No US confirmation of the Jask incident was reported.",
+    "source": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Netanyahu says Eisenkot cancelled Iran strike he ordered Dec 9",
+    "direction": "Neutral",
+    "description": "Netanyahu told Likud lawmakers that he and then-defense minister Israel Katz ordered the IDF on December 9, a day before leaving office, to prepare a major strike on Iran within days, 'preferably with the Americans – but without them if necessary.' He said Prime Minister Gadi Eisenkot and Defense Minister Avigdor Liberman cancelled the directive. Eisenkot's office denied that an attack was planned, and a White House official also disputed the account. Liberman accused Netanyahu of giving a 'manifestly illegal order.'",
+    "source": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Axios: man killed near Tehran led Iran's chemical weapons project",
+    "direction": "Escalating",
+    "description": "Axios, citing three sources, reported that Reza Shahrabi Farahani, killed with his driver in the December 20 Safadasht blast, led Iran's chemical weapons project. He was publicly the CEO of Peyman Pajouh Sina Chemical Industries. Malard's governor confirmed that the blast was security-related, reversing his earlier caution. No one claimed responsibility and Israel declined to comment. Iran International said it found no evidence tying Farahani or his company to a weapons program.",
+    "source": "https://www.iranintl.com/en/202612220585",
+    "actor": "Iran|Israel"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "2 more tankers hit: off Sohar, Oman, and off Iraq's Al Faw",
+    "direction": "Escalating",
+    "description": "UKMTO said an unknown projectile hit a tanker 8 nautical miles north of Sohar, Oman, at 09:55 UTC; the crew was unharmed. Seatrade Maritime, citing Vanguard Tech, identified it as the Liberian-flagged Bani Yas, owned by ADNOC Logistics & Services. At 09:45 UTC two projectiles were reported against another tanker 32 nautical miles southeast of Al Faw, hitting its starboard side with no casualties. No one claimed either attack.",
+    "source": "https://www.seatrade-maritime.com/security/andoc-tanker-attacked-off-sohar",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Iran claims 2 US drones downed near Hormuz, more tankers hit by mines",
+    "direction": "Escalating",
+    "description": "Iran's army said it shot down an MQM-170 west of the Strait of Hormuz and an MQ-1 to the east on the same day. The IRGC Navy said two oil tankers hit mines and caught fire in the strait, and the army reported another mine blast on a tanker in a prohibited zone east of it. All the claims come from Iranian military or state media; no US confirmation of the drone losses was reported.",
+    "source": "https://www.aa.com.tr/en/middle-east/iran-says-it-shot-down-2nd-us-drone-near-strait-of-hormuz-on-monday/4166468",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Iran to take UAE to UN Security Council over ex-commander's strike claims",
+    "direction": "Escalating",
+    "description": "Deputy Foreign Minister Kazem Gharibabadi said Iran will refer the UAE to the UN Security Council and seek compensation, 'while reserving its right to respond.' He cited former Emirati air force chief Khalid al-Buainain al-Mazrouei, now a presidential adviser, who said UAE jets took part in strikes on Iran. Iranian state media aired footage it said showed an Emirati Mirage shot down near Qeshm during the 40-day war. The IRGC threatened to answer any repeat 'even more decisively.'",
+    "source": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
+    "actor": "Iran|UAE"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "US clears $12bn missile-warning satellite sale to Saudi Arabia",
+    "direction": "Neutral",
+    "description": "The State Department approved a possible $12 billion sale to Saudi Arabia of missile-warning satellites, ground control stations, secure communications equipment, training and support. It said the sale would improve 'the security of a Major Non-NATO Ally.' The approval came as Houthi missiles and drones hit Saudi ports and energy sites. No contract has been signed and no prime contractor was named.",
+    "source": "https://www.yahoo.com/news/articles/us-approves-possible-sale-saudi-002945704.html",
+    "actor": "US|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Macron proposes new multinational force for Lebanon after UNIFIL",
+    "direction": "De-escalating",
+    "description": "Visiting French peacekeepers at Deir Kifa in southern Lebanon, President Emmanuel Macron proposed a 'new multinational mission', with French participation, to support Lebanon's army once UNIFIL's mandate ends on December 31. He urged Israel to end its occupation of southern Lebanon, calling withdrawal 'a condition for lasting security for the people of northern Israel as well as those of southern Lebanon.' He was due to meet President Joseph Aoun in Beirut on December 22.",
+    "source": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+    "actor": "France"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "US strategic oil reserve falls to record-low 259.4 million barrels",
+    "direction": "Neutral",
+    "description": "Department of Energy data showed the US Strategic Petroleum Reserve fell by about 3.7 million barrels in a week to 259.4 million, the lowest since the weekly records began in 1982. The drawdown stems partly from a US commitment to release 172 million barrels.",
+    "source": "https://boereport.com/2026/12/21/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-2/",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Strike on Saudi Arabia's Jazan port kills 1 worker, injures 2",
+    "direction": "Escalating",
+    "description": "A projectile hit a pier at Jazan's industrial port on the Red Sea, killing a Filipino worker and injuring two others. The Saudi Energy Ministry said a small fire was contained and port operations continued. The Houthis had claimed an attack on the port that day; the Saudi-led coalition blamed them and vowed to respond.",
+    "source": "https://www.iranintl.com/en/202612219482",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
     "date": "2026-12-20",
     "title": "Car blast west of Tehran kills 2; Iranian media call it assassination",
     "direction": "Escalating",
