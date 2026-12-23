@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Hezbollah blocks Beirut roads in widest protest mobilisation yet",
+    "direction": "Escalating",
+    "description": "Hezbollah supporters blocked roads in Beirut, its mainly Christian suburbs and the Bekaa Valley, and Al-Manar TV showed burning barricades in the capital. Security sources told Reuters it was the widest mobilisation in more than three weeks of daily protests. Hezbollah wants the government to reverse its December 1 decision to try men accused of smuggling explosives for the group, and the March ban on its military activity. President Joseph Aoun and Prime Minister Nawaf Salam's government refuses to back down on either.",
+    "source": "https://cyprus-mail.com/2026/12/23/hezbollah-steps-up-anti-government-protests-in-lebanon",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "IRGC says 2 more tankers hit mines in Hormuz despite US escort",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said two oil tankers struck mines and caught fire on Wednesday morning on 'unauthorized routes', one north of Khasab, Oman, and the other east of the Musandam Peninsula. It said neither completed the transit despite a US fighter jet escort. It did not name the vessels or give the condition of the crews. The claim comes from the IRGC alone.",
+    "source": "https://www.iranintl.com/en/liveblog/202612223424",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Trump after Eisenkot meeting: 'no immediate plan' to strike Iran",
+    "direction": "Neutral",
+    "description": "President Trump hosted Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for their first in-person meeting. Trump told reporters: 'There's no immediate plan. We're not looking for anything immediate. Iran is doing very poorly.' He said the US would make a decision if Tehran did not 'virtually surrender'. He also said Israel no longer expects US military aid, now $3.8 billion a year; Eisenkot later said a sharp halt in 2027 'would create a serious problem'.",
+    "source": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Eisenkot: US, Israel to form joint Iran working group",
+    "direction": "Neutral",
+    "description": "After meeting Trump, Eisenkot told reporters that the two countries will set up a strategic working group on Iran, with National Security Council chairman Nitzan Alon leading Israel's team. He said they agreed to work together against Iranian nuclear and chemical weapons, and that anyone using unconventional weapons against Israel 'will pay an unbearable price'. He also said 'an aerial campaign cannot bring down the regime' and called Netanyahu's claim of a cancelled strike 'fictitious'. The account of what was agreed is Eisenkot's.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/pm-says-he-and-trump-agreed-to-work-together-on-thwarting-iranian-wmds",
+    "actor": "Israel|US"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Strike on Sanaa camp kills 17; Houthis and Yemen government trade blame",
+    "direction": "Escalating",
+    "description": "The Houthi-run health ministry said at least 17 people were killed and 30 wounded, including women and children, at the Ahfad Bilal camp in Bani al-Harith on the edge of Sanaa. The camp houses Muhamasheen, a marginalised Black Yemeni minority. The Houthis blamed Saudi aircraft; the Saudi-backed government's military spokesman said a Houthi ballistic missile launched from Dhamar came down there. Reuters could not confirm who was responsible, and Saudi Arabia had not commented.",
+    "source": "https://nglobenews.com/en/article/yemen-sanaa-ahfad-bilal-camp-attack-17-killed-2026-12-22",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Houthis claim attacks on Saudi gas plant, Aramco site, Jazan port",
+    "direction": "Escalating",
+    "description": "The Houthis claimed attacks on the Uthmaniyah gas plant in eastern Saudi Arabia, Aramco facilities in Riyadh and Jazan port, calling them a response to Saudi strikes including the one they allege on the Ahfad Bilal camp. No hits were independently confirmed. The Saudi-led coalition had earlier reported intercepting a drone heading for the kingdom's west, plus a ballistic missile aimed at the east and two drones bound for Riyadh.",
+    "source": "https://middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "2 LNG carriers and a cargo ship hit off UAE, in Gulf",
+    "direction": "Escalating",
+    "description": "Qatari shipping company Nakilat said an unidentified object hit and damaged its jointly owned LNG carrier Al Shamal in the Gulf, with no injuries. UKMTO issued separate warnings that unknown projectiles had hit an LNG tanker 7 nautical miles southeast of Khor Fakkan, UAE, starting a fire that was put out, and a cargo ship 10 nautical miles east of the port. Both crews were safe. No one claimed the attacks.",
+    "source": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "2 tankers hit off Iraq; Baghdad orders probe, sends al-Amiri to Iran",
+    "direction": "Escalating",
+    "description": "A drone hit the bridge of the tanker Trident 9 in Iraqi waters at 09:36 UTC and left a suspected unexploded bomb on deck, Iraq's military said. The Panama-flagged tanker Ophelia1 was also damaged at Basra port, with no injuries reported. Prime Minister Ali al-Zaidi called an emergency security council session, sent Hadi al-Amiri to Iran to establish the 'causes and motives' of the tanker attacks, and gave National Security Adviser Qasim al-Aboudi 24 hours to identify who was responsible. The council called Iraqis' livelihood a 'red line'.",
+    "source": "https://www.iraqinews.com/iraq/al-zaidi-orders-two-committees-iran-visit-after-tanker-strikes-december-22-2026/",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "US aircraft disables cargo ship Ken G, 8th blockade strike since July",
+    "direction": "Escalating",
+    "description": "CENTCOM said a US military aircraft used precision munitions to knock out the propulsion of the Panama-flagged cargo ship Ken G in the Gulf of Oman, with no harm to the crew. The ship had sailed from Bandar Abbas, and CENTCOM said it had already been intercepted once and escorted out before trying again to run the blockade. CENTCOM counts 8 ships disabled and 175 redirected since July.",
+    "source": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "IRGC vows 'decisive and harsh response' to US over Iraq strike",
+    "direction": "Escalating",
+    "description": "The IRGC blamed the US for Monday's drone strike in Iraq's Dhi Qar province and threatened a 'decisive and harsh response'. It said all four dead were Iranian pilgrims returning from Karbala, contradicting Iran's own consulate in Basra, which had reported three Iranians killed, and reports that the fourth was a Kataib Hezbollah commander. It demanded that Baghdad prosecute those responsible and work towards a US military exit from the region.",
+    "source": "https://www.arabtimesonline.com/news/iran-vows-harsh-response-to-us-over-deadly-iraq-strike-irgc-disputes-victims-identities/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "UN reports 'clear progress' in Tehran on Hormuz fertiliser corridor",
+    "direction": "De-escalating",
+    "description": "UNOPS chief Jorge Moreira da Silva met Foreign Minister Abbas Araghchi in Tehran and reported 'clear progress' on a mechanism for humanitarian shipping through Hormuz. The plan would start with five fertiliser vessels a day, with UN registration, cargo checks and passage monitoring, 7-10 days after the US and Iran both approve it. Neither has announced approval. Moreira da Silva said 45 million people could be pushed into hunger if the crisis continues.",
+    "source": "https://euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+    "actor": "Other|Iran"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NYT: Nvidia chips found in Iranian drones used against US forces",
+    "direction": "Neutral",
+    "description": "The New York Times reported that US intelligence agencies found Nvidia Jetson Orin and Jetson Thor chips in Iranian-built drones intercepted in the Middle East. US defence officers and allies said the chips reached Iran earlier in 2026 through Southeast Asia and China, despite a US ban on such sales dating to 1995. Officials said some of the drones drew on Russia's AI-guided Molniya design. Nvidia said: 'We oppose use of our products by any adverse military.'",
+    "source": "https://www.jpost.com/international/article-919065",
+    "actor": "Iran"
+  },
+  {
     "date": "2026-12-22",
     "title": "Rezaei vows 'painful revenge' as bodies of 3 Iranians return from Iraq",
     "direction": "Escalating",
