@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Iran's army says 4 more tankers hit mines, 11 in 2 days",
+    "direction": "Escalating",
+    "description": "Iran's army said four more oil tankers caught fire overnight after hitting naval mines in a restricted area east of the Strait of Hormuz, bringing its count to 11 vessels in two days. It said the strait will stay closed to 'violating vessels' until all of Iran's demands are met. It gave no ship names, flags or casualties, and no independent confirmation was available.",
+    "source": "https://www.aninews.in/news/world/asia/four-more-violating-oil-tankers-hit-naval-mines-east-of-strait-of-hormuz-total-reaches-11-in-two-days-iranian-army20261224103640/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "IRGC claims 60th MQ-9 shootdown and a US drone boat",
+    "direction": "Escalating",
+    "description": "The IRGC said it shot down a US MQ-9 over Jask in southern Iran on Thursday morning, its 60th by its own count. The IRGC Navy said it also destroyed a US GARC unmanned surface vessel in the Strait of Hormuz, the fourth it claims to have destroyed or seized, and released footage it said showed the boat on fire. It says the US uses the craft to guide ships along the strait's southern route. The reports carried no US response.",
+    "source": "https://www.presstv.co.uk/Detail/2026/12/24/783943/irgc-downs-60th-us-mq-9-drone-over-jask-destroys-fourth-us-unmanned-surface-vessel-in-hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Houthis claim hits on Yanbu refinery and 2 Riyadh energy sites",
+    "direction": "Escalating",
+    "description": "Houthi spokesman Yahya Saree claimed attacks on a distillation tower at the Yanbu refinery on the Red Sea, which he said started a fire, and on a refinery and a power station in Riyadh. Saudi Arabia did not confirm any hits. The Saudi-led coalition said it intercepted a ballistic missile heading for the kingdom's east, with no injuries from debris, hours after it downed four drones aimed at Riyadh.",
+    "source": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Houthis reported to seize al-Arous heights overlooking Taiz",
+    "direction": "Escalating",
+    "description": "Military sources told Al Jazeera that the Houthis took the al-Arous area atop Jabal Sabr, which overlooks much of the besieged city of Taiz, while government forces still held several nearby hills. Yemen's government said its troops were repelling attacks and had 'neutralised' 649 Houthi fighters. The provincial government said Houthi attacks wounded 14 civilians, including six children. The UN says one million people are trapped there without basic supplies.",
+    "source": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Drones hit 3 tankers off Basra; Iraq disputes export halt",
+    "direction": "Escalating",
+    "description": "Drones struck the tankers Floria at 10:45 UTC, MT Wildbeast at 12:00 and Stella at about 13:50 in waters off Basra, Iraq's Security Media Cell said. No casualties were reported. An Iraqi security source told Al Jazeera that oil exports were impossible on Wednesday, but the Oil Ministry said there was no disruption. Basra's Provincial Council said a government inquiry found the drones were launched from outside Iraq. No one claimed the attacks.",
+    "source": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Qatar blames Iran for strike on LNG carrier Al Shamal",
+    "direction": "Escalating",
+    "description": "Qatar's Foreign Ministry accused Iran of targeting the LNG carrier Al Shamal in the Gulf, calling it 'a hostile act' and a flagrant violation of international law. It said repeated attacks were 'a dangerous escalation', demanded that Iran stop them immediately and reserved the right to take 'all necessary measures' to protect its security. Co-owner Nakilat had cited only an 'unidentified object' a day earlier.",
+    "source": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal",
+    "actor": "Qatar"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Trump, Eisenkot reportedly agree 3 triggers for striking Iran",
+    "direction": "Neutral",
+    "description": "Channel 12 reported that Trump and Eisenkot agreed at Mar-a-Lago on three triggers for military action: Iran making chemical weapons operational, enriching uranium from 60% to 90%, or pursuing other routes to specialised warheads. Only the chemical weapons line is confirmed on record by both leaders. Trump told the channel that a strike was under consideration but not urgent, and that Eisenkot and Netanyahu are like 'twins' on Iran.",
+    "source": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Semafor: some Trump officials want strikes before new Congress",
+    "direction": "Escalating",
+    "description": "Semafor reported that some Trump administration officials want new military operations, with Iran a possible target, before Democrats take control of Congress in about two weeks. An unnamed official said 'a lot of people in the admin' want to 'get stuff done before the new Congress'. The report said Trump has so far not been inclined to restart fighting with Iran.",
+    "source": "https://www.semafor.com/article/12/23/2026/trump-officials-debate-military-action-ahead-of-new-congress",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "IDF chief tells new pilots 'decisive missions' may come soon",
+    "direction": "Escalating",
+    "description": "IDF Chief of Staff Eyal Zamir told graduating pilots at Hatzerim Airbase that 'in the very near future you will find yourselves on important and decisive missions', which Israeli media read as a hint at renewed war with Iran. Defense Minister Avigdor Liberman told the ceremony that 'geographic distance does not grant them immunity'. The speeches came hours after Trump said he had no immediate plan to attack Iran.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/idf-chief-tells-new-pilots-they-may-be-needed-for-action-soon-hinting-at-war-with-iran/",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Liberman seeks Netanyahu prosecution over Dec 9 Iran order",
+    "direction": "Neutral",
+    "description": "Defense Minister Avigdor Liberman told the Jerusalem Post he will ask the state comptroller and attorney general to have Netanyahu 'investigated and prosecuted' over his December 9 order to prepare a strike on Iran. He said the IDF advised against it and that neither Washington nor the cabinet was consulted. Netanyahu's office accused Liberman of lying and said he had cancelled a strike meant to counter a grave threat.",
+    "source": "https://www.jfeed.com/news-israel/liberman-seeks-criminal-proceedings-against",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Israel strikes Hezbollah missile plant at Janta again",
+    "direction": "Escalating",
+    "description": "Israel struck an underground Hezbollah missile production site near Janta in Lebanon's Beqaa Valley, which it had hit at least eight times before, most recently on December 15. The IDF said it had identified Hezbollah activity there and aimed to 'prevent the restoration of the organization's weapons production capabilities'.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-on-underground-hezbollah-missile-plant-deep-inside-lebanon/",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Israel reportedly warns Beirut of war if Hezbollah seizes state",
+    "direction": "Escalating",
+    "description": "Asharq Al-Awsat reported that Israel used US and European mediators to warn President Joseph Aoun it would 'respond forcefully if Hezbollah crossed red lines and attempted to seize control of state institutions'. The reported threats included resuming full-scale operations and striking Beirut's Dahiyeh suburbs. A Lebanese source said Aoun takes them seriously and has informed Parliament Speaker Nabih Berri.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/report-israel-warned-beirut-it-could-resume-war-if-hezbollah-protests-threaten-to-overrun-regime/",
+    "actor": "Israel|Lebanon"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Saudi strike on Sanaa market kills 1, Houthis say",
+    "direction": "Escalating",
+    "description": "The Houthi-run health ministry said a Saudi airstrike on the Nour al-Asimah clothing market in northern Sanaa killed one person and injured eight, and that strikes in the al-Dhabab area of Taiz injured three. Houthi-run Al-Masirah TV said 21 shops burned out and 10 homes were damaged. The figures were not independently verified.",
+    "source": "https://www.siasat.com/houthis-say-one-killed-11-wounded-in-saudi-strikes-on-yemen-3607127/",
+    "actor": "Saudi Arabia"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "UN mission: Iran uses war to deepen crackdown; 130+ on death row",
+    "direction": "Neutral",
+    "description": "The UN Fact-Finding Mission on Iran said repression has worsened in the year since the protest crackdown, with Tehran using the conflict with the US and Israel to justify harsher laws and death sentences. It said more than 130 people are reportedly on death row over the protests, including at least six women and three boys. Mission chair Sara Hossain condemned 'Iran's instrumentalisation of hostilities'.",
+    "source": "https://news.un.org/en/story/2026/12/1169062",
+    "actor": "Iran|Other"
+  },
+  {
     "date": "2026-12-23",
     "title": "Hezbollah blocks Beirut roads in widest protest mobilisation yet",
     "direction": "Escalating",
@@ -9,10 +121,10 @@
   },
   {
     "date": "2026-12-23",
-    "title": "IRGC says 2 more tankers hit mines in Hormuz despite US escort",
+    "title": "IRGC says 4 tankers hit mines in Hormuz in one day",
     "direction": "Escalating",
-    "description": "The IRGC Navy said two oil tankers struck mines and caught fire on Wednesday morning on 'unauthorized routes', one north of Khasab, Oman, and the other east of the Musandam Peninsula. It said neither completed the transit despite a US fighter jet escort. It did not name the vessels or give the condition of the crews. The claim comes from the IRGC alone.",
-    "source": "https://www.iranintl.com/en/liveblog/202612223424",
+    "description": "The IRGC Navy said two oil tankers struck mines and caught fire on Wednesday morning on 'unauthorized routes', one north of Khasab, Oman, and the other east of the Musandam Peninsula, despite a US fighter jet escort. It later said two more 'non-compliant' tankers had hit mines, making four that day. It did not name the vessels or give the condition of the crews. The claims come from the IRGC alone.",
+    "source": "https://www.dawn.com/live/iran-israel-war#2053286",
     "actor": "Iran"
   },
   {
