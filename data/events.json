@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Iraqi delegation reaches Tehran over Basra tanker attacks",
+    "direction": "De-escalating",
+    "description": "A senior Iraqi delegation arrived in Tehran on Saturday for talks on the drone attacks on tankers off Basra, Shafaq News reported. It includes Badr leader Hadi al-Amiri, Popular Mobilization Forces chairman Faleh al-Fayyadh, Deputy Prime Minister Mohsen al-Mandalawi and National Security Adviser Qasim al-Aboudi. Baghdad says 13 drones launched from outside Iraq caused about $700 million in losses, but has not publicly named a culprit. Badr's own parliamentary bloc disputed the loss figure on Friday.",
+    "source": "https://en.hathalyoum.net/articles/313331",
+    "actor": "Iraq|Iran"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Houthis report air strikes on Salif and Ras Isa ports",
+    "direction": "Escalating",
+    "description": "Houthi-run Al-Masirah TV said air strikes hit the Red Sea ports of Salif and Ras Isa in Hodeidah province early Saturday, and blamed Saudi Arabia. It gave no immediate details of casualties or damage, and the claim was not independently verified. A vessel at Ras Isa had been hit from the air the day before.",
+    "source": "https://tribune.com.pk/story/2647494/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Kataib Hezbollah claims drone attack on US base in Kuwait",
+    "direction": "Escalating",
+    "description": "Iraqi militia Kataib Hezbollah said its fighters attacked 'a US base in Kuwait' on Thursday, 'in response to the latest American aggression on Iraq that was launched from there', a reference to Monday's deadly strike in southern Iraq. It did not name the base, and the claim was not independently confirmed. Kuwait's Foreign Ministry said armed groups launched the drones from Iraqi territory, urged Baghdad to act immediately and reserved the right to defend itself. Saudi Arabia, the UAE, Bahrain, Jordan and Egypt condemned the attack.",
+    "source": "https://www.arabnews.com/middle-east/drone-attacks-on-kuwait-were-launched-from-iraq-says-foreign-ministry-3017771",
+    "actor": "Iraq|Kuwait"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Air strike hits fuel vessel at Yemen's Ras Isa port",
+    "direction": "Escalating",
+    "description": "An air strike hit a vessel trying to unload fuel at the Houthi-held Red Sea port of Ras Isa, two Yemeni military sources told Reuters. Houthi-run Al-Masirah TV gave a preliminary toll of two dead and 10 wounded and blamed Saudi Arabia. The Saudi-led coalition denied targeting civilians at the port. It also said it had destroyed a Houthi drone heading for the Riyadh region.",
+    "source": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Projectile sets tanker ablaze off Saudi Arabia's Jubail",
+    "direction": "Escalating",
+    "description": "An unknown projectile hit a tanker 66 nautical miles northeast of Al Jubail in the Gulf at 12:30 UTC, UKMTO said, citing a third party. The fire was put out, the crew was unharmed and no environmental damage was reported. UKMTO did not identify the ship or who fired.",
+    "source": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "IRGC claims 2 more tankers hit mines, 4 on Friday",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said two more oil tankers struck mines and caught fire west of the Strait of Hormuz on Friday afternoon, bringing its count for the day to four. It said they were smuggling oil under US fighter jet protection, but gave no ship names, damage or casualties. It warned shipowners that enforcement 'will not be limited to the geographical confines of the Strait of Hormuz'. The claim was not independently confirmed; Washington has called earlier mine claims lies.",
+    "source": "https://en.mehrnews.com/news/250295/2-violating-tankers-catch-fire-in-west-Hormuz-after-mines-hit",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Clashes return to Beirut as Hezbollah's Christmas pause ends",
+    "direction": "Escalating",
+    "description": "Hezbollah supporters fired fireworks and sound grenades at the entrances and guards of the Grand Serail, Lebanon's government headquarters, overnight into Saturday. Security forces drove them back with tear gas. Shots were heard nearby, though it was unclear who fired, and no casualties were reported. Protesters cut several main roads, and security forces closed the Ring Bridge in both directions.",
+    "source": "https://alquds.com/en/posts/532645-clashes-renew-in-beirut-after-suspension-of-hezbollah-protests-ends",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "IDF destroys 5 Hezbollah tunnels in Lebanon's Zibqin Valley",
+    "direction": "Escalating",
+    "description": "The IDF said it blew up the last of five Hezbollah tunnels in the Zibqin Valley overnight, ending a two-week operation inside its southern Lebanon buffer zone. The main tunnel was about 150 metres long. Troops found living quarters, booby traps and dozens of weapons, including RPGs. The IDF reported no Israeli injuries.",
+    "source": "https://www.timesofisrael.com/idf-says-it-demolished-5-hezbollah-tunnels-deep-in-its-south-lebanon-buffer-zone/",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Qatar takes Iran's strike on LNG carrier to UN Security Council",
+    "direction": "Neutral",
+    "description": "Qatar sent identical letters to UN Secretary-General Antonio Guterres and Security Council president Lewis Garseedah Brown II over Iran's targeting of the LNG carrier Al Shamal. It called the attack 'a hostile act' and demanded that Iran 'immediately cease all hostile acts targeting neighboring countries'. Qatar reserved the right to take 'all necessary measures' to protect its security and asked for the letters to be circulated as official Council documents.",
+    "source": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal",
+    "actor": "Qatar"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Iran lists Australian navy as 'terrorist organization'",
+    "direction": "Escalating",
+    "description": "Iran's Foreign Ministry designated the Royal Australian Navy a terrorist organization 'as a retaliatory measure' for Australia's listing of the IRGC in November 2025. It cited Article 7 of a 2019 law that allows countermeasures against states that follow the US designation of the Guards. The statement called the IRGC 'a component of Iran's official armed forces'.",
+    "source": "https://tass.com/world/2241213",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Rights group: Iran executed at least 1,303 people in 2026",
+    "direction": "Neutral",
+    "description": "The rights group HRA counted at least 1,303 executions in Iran in 2026, down 32.2% from a year earlier, including 41 tied to the January protests. Death sentences rose 53.6% to 258. It recorded 59,712 arrests through December 23, at least 53,987 of them protest-related, and said US-Israeli strikes had killed at least 3,620 people, including 1,634 civilians. The figures are preliminary.",
+    "source": "https://www.iranintl.com/en/202612259182",
+    "actor": "Iran"
+  },
+  {
     "date": "2026-12-25",
     "title": "IRGC threatens years-long Middle East energy shutdown if struck again",
     "direction": "Escalating",
