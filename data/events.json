@@ -1,5 +1,109 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Pezeshkian: Iran plans round-the-clock missile and drone output",
+    "direction": "Escalating",
+    "description": "President Masoud Pezeshkian told parliament by video that the armed forces plan to produce missiles and drones 24 hours a day. His draft budget for the year starting in March gives defence 12.9% of public spending, against a legal minimum of 5%, and raises military pay and pensions by 60%. He said blocked sea routes and overland curbs had sent oil exports plunging: 'They have disrupted every route through which we were supposed to conduct our trade.'",
+    "source": "https://www.iranintl.com/en/202612277586",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Iran claims 2 more tankers hit mines, after 4 on Saturday",
+    "direction": "Escalating",
+    "description": "Iran's navy said two oil tankers hit mines and caught fire early Sunday in a restricted area east of the Strait of Hormuz, and that US support would not keep such ships safe. Iran's military had reported four tankers ablaze on Saturday on routes it had not authorised. It gave no ship names or casualties for Sunday's incidents. Reuters could not verify Saturday's reports, and Washington has called earlier mine claims lies.",
+    "source": "https://en.mehrnews.com/news/250390/Iran-Army-reports-more-tanker-blasts-in-Strait-of-Hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Houthis say Saudi strikes hit Sanaa presidential palace",
+    "direction": "Escalating",
+    "description": "The Houthis said Saudi Arabia struck the presidential palace, a power plant and a clothing warehouse in Sanaa. Their Saba news agency reported seven people injured at the warehouse: three civil defence workers and four civilians. Saudi Arabia did not immediately comment. The Saudi-led coalition said it shot down two Houthi drones heading for the kingdom's west the same day.",
+    "source": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Israel kills Hezbollah military chief Abu Issa near Beirut",
+    "direction": "Escalating",
+    "description": "An Israeli airstrike on an apartment in Dohat al-Hoss, just south of Beirut, killed Hezbollah chief of staff Bilal Abu Issa. Hezbollah confirmed his death on Sunday, naming him as Mohammad Ali Sharaf, or 'Hajj Abu Issa'. It was the first strike in the Beirut area since June and the first on a senior Hezbollah figure since Eisenkot took office on December 10. The IDF said he posed an 'imminent threat' and that Washington was told in advance. He is the third holder of the post Israel has killed since October 2023.",
+    "source": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Iraq on top alert as Kataib Hezbollah threatens US embassy area",
+    "direction": "Escalating",
+    "description": "Iraq arrested leaders of Kataib Hezbollah and its political ally, the Huqooq Movement, an Iraqi official told Al Jazeera. The militia then told residents to stay at least 250 metres from the US embassy in Baghdad from 6pm, and gave staff of firms it links to Prime Minister Ali al-Zaidi three days to quit. Zaidi put forces nationwide on maximum alert, and the Counter-Terrorism Service vowed to 'strike with an iron fist'. Late on Saturday the militia told its fighters to hold off until they receive new orders.",
+    "source": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Debris from Houthi missile kills 2 women, injures 24 in Riyadh",
+    "direction": "Escalating",
+    "description": "Debris from an intercepted Houthi cruise missile killed an Egyptian woman and a Syrian woman in Riyadh and injured 24 people, Saudi authorities said. They were the capital's first reported deaths from such attacks since October. Houthi spokesman Yahya Saree claimed strikes on two Riyadh power stations and a radar in Khamis Mushait, and promised escalation until Saudi attacks and the port blockade end.",
+    "source": "https://www.timesofisrael.com/alleged-houthi-attacks-kill-2-in-riyadh-7-in-yemeni-city-held-by-iran-backed-groups-rivals/",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Drone strike on Taiz school shelter kills 7, wounds 60",
+    "direction": "Escalating",
+    "description": "A drone hit a school housing displaced people in the besieged Yemeni city of Taiz, killing seven civilians and wounding 60, a government military spokesman said. Two medical workers confirmed the deaths to Reuters. The spokesman and a provincial official blamed the Houthis, who did not immediately comment, and Reuters could not verify who launched the drone.",
+    "source": "https://www.timesofisrael.com/alleged-houthi-attacks-kill-2-in-riyadh-7-in-yemeni-city-held-by-iran-backed-groups-rivals/",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Hezbollah road blockade halts flights at Beirut airport",
+    "direction": "Escalating",
+    "description": "Hezbollah supporters blocked the roads to Beirut airport with burning tyres and truckloads of rubble from about 10:30 UTC on Saturday. The airport suspended flights from 04:00 to 10:00 UTC on Sunday because staff could not get to work, and Middle East Airlines cancelled 36 flights. The protesters want detainees in an explosives smuggling case freed and a March ban on Hezbollah's military activity reversed. Organisers paused the sit-in on Sunday morning for Abu Issa's funeral.",
+    "source": "https://www.freemalaysiatoday.com/category/world/2026/12/27/beirut-airport-suspends-sunday-morning-flights-as-hezbollah-supporters-blockade-roads",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Rezaei tells Iraqi delegation Iran will 'avenge' slain Guards",
+    "direction": "Escalating",
+    "description": "Supreme National Security Council Secretary Mohsen Rezaei told visiting Iraqi delegation leader Hadi al-Amiri that Iran 'will avenge the blood of our martyrs', referring to Monday's drone strike that killed IRGC members in southern Iraq. Tehran blames the US. Rezaei accused Washington of trying to return to Iraq and to divide Iraqis and Iranians. No outcome on the Basra tanker attacks, the reason for the visit, was announced.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802",
+    "actor": "Iran|Iraq"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Iran names ex-Quds Force commander as ambassador to Iraq",
+    "direction": "Neutral",
+    "description": "Iran presented Abdolreza Mesgarian as its new ambassador in Baghdad, replacing Mohammad Kazem Al-e Sadegh, Iran International reported. He once led the Ramadan Headquarters, a branch of the IRGC's Quds Force, was close to Qassem Soleimani and had ties to Iran-backed Iraqi armed groups. President Pezeshkian received him on the day Baghdad went on maximum alert over Kataib Hezbollah.",
+    "source": "https://www.iranintl.com/en/202612268735",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Araghchi says nuclear fatwa stands, 19 days after calling it gone",
+    "direction": "De-escalating",
+    "description": "Foreign Minister Abbas Araghchi told Uzbek media that Supreme Leader Mojtaba Khamenei 'has not changed this fatwa to date', referring to his father's religious ban on nuclear weapons. On December 7 Araghchi had said 'there is no fatwa like that anymore'. He said Iran remains committed to the Non-Proliferation Treaty, but that strikes on its nuclear sites have led some Iranians to question membership. Mojtaba Khamenei has issued no public nuclear fatwa of his own.",
+    "source": "https://www.iranintl.com/en/202612266000",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Saudi-led coalition acts against 4 ships at Ras Isa",
+    "direction": "Escalating",
+    "description": "The Saudi-led coalition said it took action against four ships it accused of smuggling supplies to the Houthis through Ras Isa port. Spokesman Turki al-Maliki said they had avoided UN inspection and entered Yemeni waters without permits, and warned that other ships would face similar measures. He did not say what the action was or name the ships. The coalition reported action against three ships on December 19.",
+    "source": "https://www.arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861",
+    "actor": "Saudi Arabia"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Second tanker in two days hit off Saudi Arabia's Jubail",
+    "direction": "Escalating",
+    "description": "An unknown projectile hit a tanker's engine room 69 nautical miles northeast of Jubail in the Gulf, starting a fire on the upper deck at 22:45 UTC on Saturday, UKMTO said. The crew was safe and no environmental damage was reported. UKMTO did not say who fired. Another tanker had been hit in the same area on Friday.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802",
+    "actor": "Other"
+  },
+  {
     "date": "2026-12-26",
     "title": "Iraqi delegation reaches Tehran over Basra tanker attacks",
     "direction": "De-escalating",
