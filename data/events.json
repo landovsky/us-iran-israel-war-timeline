@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Iran says 3 more tankers hit mines east of Hormuz",
+    "direction": "Escalating",
+    "description": "Iran's army said three more oil tankers hit naval mines east of the Strait of Hormuz between Sunday night and Monday morning, caught fire and could not continue. It said they had entered a restricted area, ignored warnings and switched off their navigation and identification systems. It gave no ship names or casualties, and the claim has not been independently confirmed.",
+    "source": "https://openthemagazine.com/world/strait-of-hormuz-iran-claims-three-more-tankers-caught-fire-after-hitting-naval-mines",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Iran insists it answered US offer of direct talks",
+    "direction": "Neutral",
+    "description": "Foreign Ministry spokesman Esmaeil Baghaei said Tehran replied at once to the December 5 message from JD Vance and Scott Bessent: 'Who said we didn't respond to the message? Our response was very clear.' A senior Iranian official had told Reuters a day earlier that Iran had not yet replied. Baghaei called the publicity psychological warfare and said leaving sanctions and the blockade out of the first phase was 'an extraordinarily burdensome precondition'.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Vance-Bessent letter offered Iran direct talks 'within days'",
+    "direction": "De-escalating",
+    "description": "Axios published details of a December 5 letter in which Vice President JD Vance and Treasury Secretary Scott Bessent asked Iran for direct talks within days. It said the US 'will no longer communicate through mediators' and ruled out 'immediate, upfront relief on the sanctions or blockade'. A senior Iranian official told Reuters that the message included a WhatsApp number and that Tehran had not replied. The White House, Vance's office and the Treasury declined to comment.",
+    "source": "https://worldisraelnews.com/iran-snubbed-letter-by-vance-bessent-calling-for-direct-talks-report/",
+    "actor": "US|Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Trump: Iran 'treading on very dangerous territory'",
+    "direction": "Escalating",
+    "description": "President Trump told Fox News correspondent Trey Yingst that Iran is 'treading on very dangerous territory', adding: 'They better be careful. They're overplaying their hand.' The warning followed US concern about a recent rise in Iranian military activity. Trump called the Iranians 'unreliable' but indicated that indirect negotiations are continuing.",
+    "source": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Iran nuclear chief rules out sending uranium abroad",
+    "direction": "Escalating",
+    "description": "Atomic energy chief Mohammad Eslami said transferring Iran's enriched uranium is 'absolutely not on the table' and that Tehran is not negotiating with anyone about it. He claimed US and Israeli attacks had not set the nuclear programme back. He said inspectors can enter damaged sites only after a written deal with the IAEA on procedures. The agency said in November that it could not confirm the size or location of the stockpile, last estimated at 440.9 kg enriched to up to 60%.",
+    "source": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Israel hits Bekaa with 21 strikes, bombs Nabi Chit building",
+    "direction": "Escalating",
+    "description": "Eight Israeli jets carried out 21 strikes on the Shaara Heights in eastern Lebanon, two security officials and witnesses told Reuters. Two more strikes hit a building in Nabi Chit that the IDF called a Hezbollah weapons depot, after its first evacuation warning in Lebanon since September 6. A strike there wounded two civil defence workers who were trying to rescue a woman. The IDF said it also hit an underground missile production site near Janta.",
+    "source": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Hezbollah keeps 'all options on the table' at chief's funeral",
+    "direction": "Escalating",
+    "description": "At the Beirut funeral of military chief Abu Issa, Hezbollah executive council head Ali Daamoush said the group was keeping 'all options on the table' to defend Lebanon. He warned that Israeli escalation would have serious consequences across the region, and said Lebanon's leaders 'cannot be entrusted with running the country'. Hezbollah suspended its airport sit-in for the procession, and flights resumed after an 18-hour blockade.",
+    "source": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Beirut blasts: Hezbollah blames factory fire, Israel denies strike",
+    "direction": "Neutral",
+    "description": "Three explosions shook the Madi neighbourhood in Beirut's southern suburbs at about 23:20 UTC on Sunday. Two Lebanese security sources first told Reuters that Israeli strikes were suspected, but the Israeli military denied any attack. Hezbollah MP Ibrahim al-Moussawi blamed chemicals in a shoe factory and said there were 'no injuries, nor airstrikes or assassinations'. The National reported that injured people were taken to hospital. The cause has not been independently confirmed.",
+    "source": "https://www.thenationalnews.com/news/mena/2026/12/28/explosions-in-beirut-caused-by-fire-at-shoe-factory/",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Strike on Taiz market kills 18; Houthis and government trade blame",
+    "direction": "Escalating",
+    "description": "At least 18 people were killed at a market in Yemen's Taiz governorate, Houthi-run Al Masirah TV said, raising its earlier toll of 11 dead and blaming a Saudi strike. Yemen's Saudi-backed government forces said a Houthi ballistic missile aimed at Taiz fell on the market. They said they had detected 14 ballistic missile launches toward Taiz in 24 hours. Saudi Arabia did not immediately comment, and neither account has been independently confirmed.",
+    "source": "https://www.yahoo.com/news/world/articles/eleven-killed-saudi-strike-yemen-150957837.html",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Houthis hit Jeddah power substation; coalition vows response",
+    "direction": "Escalating",
+    "description": "The Saudi-led coalition said the Houthis targeted a transformer at an electricity substation in Jeddah. Spokesman Turki al-Maliki promised a 'firm response' to 'systematic Houthi attacks' on civilian infrastructure. The Makkah-based Muslim World League said one transformer was damaged. The Houthis claimed the attack and said they had also hit a power station in Riyadh, which Saudi Arabia did not confirm.",
+    "source": "https://www.arabnews.com/saudi-arabia/houthis-target-power-facility-in-jeddah-coalition-says-3017944",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Projectile hits inbound tanker in Strait of Hormuz off Oman",
+    "direction": "Escalating",
+    "description": "An unidentified projectile hit an inbound tanker 18 nautical miles northeast of Khasab, Oman, at 19:02 UTC, UKMTO said, citing the ship's master. The crew was safe and no environmental damage was reported. UKMTO did not name the ship or say who fired.",
+    "source": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Iraq replaces navy and air defence chiefs amid militia standoff",
+    "direction": "Neutral",
+    "description": "Iraq named Saad Oraibi to lead its navy and Mohammed Rashid to lead air defence, a week after replacing the heads of its ground forces and military intelligence. i24NEWS reported that Oraibi previously led an investigation into Kataib Hezbollah smuggling. The defence minister told the new air defence chief to get new systems ready for deployment. Baghdad stayed on its highest alert, though the militia's Saturday deadline to clear the US embassy area passed quietly.",
+    "source": "https://english.aawsat.com/arab-world/5357596-al-zaidi-tightens-grip-iraq%E2%80%99s-naval-and-air-defense-forces",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Iran's army claims US MQM-170 drone downed near Qeshm",
+    "direction": "Escalating",
+    "description": "Iran's army said its air defence force used electronic warfare to take control of a US MQM-170 drone and bring it down in the Gulf, south of Qeshm Island. It did not say when. The IRGC had claimed its 13th drone of that type on December 23. The report cited no US response, and US Central Command has repeatedly dismissed earlier IRGC shootdown claims.",
+    "source": "https://www.presstv.co.uk/Detail/2026/12/27/784230/irans-army-takes-control-brings-down-us-mqm-170-drone-near-hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Secret RAND study: US Air Force was unready for Iran war",
+    "direction": "Neutral",
+    "description": "The New York Times reported on a secret RAND study of the war's first 40 days, commissioned by Air Combat Command and finished in June. It found that the Air Force used munitions at twice the rate Central Command had forecast, and would need 5 to 10 years to rebuild offensive weapons to the level needed for a war with China. Communications blackouts lasted up to 24 hours and contributed to Kuwait mistakenly downing three US F-15Es. The White House said the military 'achieved all of the goals' of the operation.",
+    "source": "https://www.inquirer.com/news/nation-world/iran-war-air-force-secret-report-unprepared-response-munitions-us-israel-trump-netanyahu-china-20261227.html",
+    "actor": "US"
+  },
+  {
     "date": "2026-12-27",
     "title": "Pezeshkian: Iran plans round-the-clock missile and drone output",
     "direction": "Escalating",
