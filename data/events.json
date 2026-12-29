@@ -1,5 +1,109 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "South Korea's parliament widens naval mission toward Hormuz",
+    "direction": "Neutral",
+    "description": "South Korea's parliament voted 215-14, with five abstentions, to extend the Cheonghae naval unit's mission to the end of 2027 and widen its area to waters south of Oman, nearer the Strait of Hormuz. A maritime patrol plane and unmanned mine-countermeasure gear will join its destroyer and helicopter. Ruling-party lawmaker Kim Byung-joo said it was 'absolutely not a back-door troop deployment, much less a deployment to the Strait of Hormuz'. Trump had pressed Seoul for months to contribute to the war.",
+    "source": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "NYT: Iran rebuilt Hezbollah arms route through Iraq and Syria",
+    "direction": "Escalating",
+    "description": "A New York Times investigation found that Iran opened new smuggling routes to Hezbollah through Iraq and Syria after Assad's fall cut the old corridor. Weapons were taken apart and moved into Syria in Iraqi trucks and oil tankers, and two Lebanese officials said the cargo was mainly first-person-view drones. Hezbollah also reportedly recruited at least several hundred former Assad security personnel. Its media office called the findings 'baseless allegations'.",
+    "source": "https://www.jpost.com/middle-east/article-919652",
+    "actor": "Iran|Lebanon"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "US destroys Iranian sea drone suspected of laying mines in Hormuz",
+    "direction": "Escalating",
+    "description": "US Central Command said a military aircraft used precision munitions to destroy an Iranian sea drone 'suspected of attempting to lay mines in the Strait of Hormuz'. It said the IRGC had launched the vessel from Iran's central coast, and released video. Four days earlier Treasury Secretary Scott Bessent had dismissed the mine threat, saying 'the only mines in Iran are the underground ones'. CENTCOM says the main shipping routes are free of mines.",
+    "source": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Qatari LNG carrier Bu Samra hit in Strait of Hormuz",
+    "direction": "Escalating",
+    "description": "Several objects of unknown origin hit and damaged the Qatari LNG carrier Bu Samra as it passed through the Strait of Hormuz, its owner Nakilat said. No crew were hurt, and checks for damage and pollution continue. Nakilat blamed no one but called any action that endangers seafarers and commercial shipping 'unacceptable'. Qatar took Iran's strike on another LNG carrier, Al Shamal, to the UN Security Council on December 25.",
+    "source": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115",
+    "actor": "Qatar"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Drone attack on MV Ocean Freedom kills Indian sailor",
+    "direction": "Escalating",
+    "description": "A drone attack on the Antigua and Barbuda-flagged MV Ocean Freedom killed Indian seafarer Tudar Bellarmine Fernando, India's shipping minister Sarbananda Sonowal said. The ship carried 17 Indian crew and was diverted to Khor Fakkan in the UAE. Sonowal gave no location and blamed no one; some Indian media placed the attack near the Strait of Hormuz.",
+    "source": "https://businessupturn.com/world/indian-seafarer-tudar-bellarmine-fernando-dies-after-drone-attack-on-mv-ocean-freedom-ship-diverted-to-uaes-khor-fakkan",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Projectiles hit 2 outbound tankers off Oman, injuring 1",
+    "direction": "Escalating",
+    "description": "UKMTO reported two outbound tankers hit by unknown projectiles while leaving the Strait of Hormuz. The first was struck on the starboard side of its bridge 9 nautical miles east of Kumzar at about 22:10 UTC on Sunday; one crew member was injured and the ship sailed on. The second was hit 7 nautical miles north of Khasab at about 18:18 UTC on Monday, with its crew safe. UKMTO did not name the ships or say who fired.",
+    "source": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "IRGC says 3 tankers under US air cover hit mines",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said three oil tankers hit sea mines and caught fire while using 'unauthorised routes' through the Strait of Hormuz, one north of Khasab and two in the western strait. It said this happened 'despite having air cover from US military fighter jets'. It gave no ship names or casualties, and the claim has not been independently confirmed. The army had made a separate claim of three tankers east of the strait earlier on Monday.",
+    "source": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Trump: Iran in 'final period', Pickaxe Mountain could be next",
+    "direction": "Escalating",
+    "description": "At a Mar-a-Lago news conference on the Cuba strikes, President Trump said 'Iran is in its final period' and is 'a shell of itself as a country'. He said of the underground Pickaxe Mountain site near Natanz: 'Now we have another site that we're looking at doing.' He announced no decision, saying 'if they're not smart, we'll end it very quickly'. He also claimed 'total control' of the Strait of Hormuz on a day when several ships were reported hit there.",
+    "source": "https://www.breitbart.com/politics/2026/12/28/trump-says-iran-is-in-its-final-period-renews-threat-to-strike-pickaxe-mountain/",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "US bombs Havana sites; Iran calls Washington 'urgent threat'",
+    "direction": "Escalating",
+    "description": "US forces struck a naval shipyard and a military site in Havana, which Trump said were part of Cuba's 'offensive drone and missile program'. Iranian Foreign Minister Abbas Araghchi said the attack showed the US 'is a significant and urgent threat to international peace and security'. Ebrahim Azizi, head of the Iranian parliament's national security commission, called it an attempt by Trump 'to escape the impasse of his defeat in Iran'.",
+    "source": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+    "actor": "US|Iran"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Yemen government claims advances in Taiz and Lahij",
+    "direction": "Escalating",
+    "description": "Yemen's Saudi-backed government said its forces captured positions and destroyed Houthi vehicles in Taiz and Lahij provinces, a day after claiming control of Jabal Manzar in the Haifan area. It also reported air attacks on the Taiz, Lahij and Marib fronts. The Houthis counted 136 air raids on Sanaa and five other provinces in 24 hours. Presidential council head Rashad al-Alimi called breaking the siege of Taiz, where about 1 million people are trapped, the 'top priority'.",
+    "source": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Saudis down 3 Houthi drones, deny bombing Sanaa palace",
+    "direction": "Neutral",
+    "description": "Saudi forces said they intercepted three Houthi drones on Monday. Coalition spokesman Turki al-Maliki rejected the Houthi report of a strike on Sanaa's Republican Palace a day earlier: 'The Houthi terrorist militia's claims about coalition forces targeting the Republican Palace in Sanaa are false.' Neither side's account has been independently confirmed.",
+    "source": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+    "actor": "Saudi Arabia"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Syria, Lebanon agree Damascus as backup for Beirut airport",
+    "direction": "Neutral",
+    "description": "Syria said it agreed with Lebanon to draw up a plan letting airlines use Damascus airport if Beirut's is disrupted, after Hezbollah supporters' roadblocks halted flights on Sunday. Syrian aviation chief Omar al-Hosari called it 'a precautionary and proactive measure, not a decision to divert flights from Beirut to Damascus'. No start date or participating airlines were given.",
+    "source": "https://www.arabnews.com/middle-east/syria-lebanon-agree-on-plan-to-use-damascus-airport-if-beirut-flights-disrupted-3018081",
+    "actor": "Lebanon|Other"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Pahlavi calls strikes for January 8-9 crackdown anniversary",
+    "direction": "Neutral",
+    "description": "On the first anniversary of Iran's nationwide uprising, exiled crown prince Reza Pahlavi called for strikes inside Iran on January 8 and 9, with chanting and candle lighting at 8 p.m. on both days. The dates mark the deadliest days of the 2026 crackdown. The rights group HRA has verified at least 7,068 deaths; Iran International reports more than 36,500. Pahlavi told supporters that 'protecting your lives and safety must remain the highest priority'.",
+    "source": "https://www.iranintl.com/en/202612286405",
+    "actor": "Other"
+  },
+  {
     "date": "2026-12-28",
     "title": "Iran says 3 more tankers hit mines east of Hormuz",
     "direction": "Escalating",
@@ -14,6 +118,22 @@
     "description": "Foreign Ministry spokesman Esmaeil Baghaei said Tehran replied at once to the December 5 message from JD Vance and Scott Bessent: 'Who said we didn't respond to the message? Our response was very clear.' A senior Iranian official had told Reuters a day earlier that Iran had not yet replied. Baghaei called the publicity psychological warfare and said leaving sanctions and the blockade out of the first phase was 'an extraordinarily burdensome precondition'.",
     "source": "https://www.iranintl.com/en/liveblog/202612267802",
     "actor": "Iran"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Military grenade wounds 8 riot police at Beirut protest",
+    "direction": "Escalating",
+    "description": "A grenade wounded eight Lebanese riot police on Bliss Street in Beirut's Hamra district on Sunday evening as they confronted protesters. The Internal Security Forces said shrapnel and a site inspection showed it was a military defensive grenade, and blamed protesters. The unrest follows weeks of demonstrations by Hezbollah supporters over an explosives case. No arrests were reported.",
+    "source": "https://www.naharnet.com/stories/en/324687-isf-say-protesters-threw-highly-dangerous-military-grenade-at-riot-control-unit",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Badr leader brokers pause between Baghdad and Kataib Hezbollah",
+    "direction": "De-escalating",
+    "description": "Badr leader Hadi al-Amiri secured a preliminary understanding between Prime Minister Ali al-Zaidi and Kataib Hezbollah, Shafaq News reported, citing one unnamed source. It said Zaidi agreed to free several detained members but refused to discuss an apology or curbs on security commanders. Militia leader Abu Hussein al-Hamidawi then told fighters to stand down. Baghdad has not confirmed any releases, and The New Arab, which credited Iran with the truce, reported that Zaidi will not free the commanders.",
+    "source": "https://en.hathalyoum.net/articles/313469",
+    "actor": "Iraq"
   },
   {
     "date": "2026-12-27",
