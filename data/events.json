@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Projectile hits tanker at Saudi Arabia's Jazan refinery",
+    "direction": "Escalating",
+    "description": "An unknown projectile hit a tanker at Saudi Aramco's Jazan refinery on the Red Sea at 01:46 UTC, UKMTO said. The crew was unharmed and no environmental damage was found. UKMTO did not name the ship or say who fired. Hours earlier the Houthis had claimed attacks on Saudi energy sites, but did not mention the tanker. The refinery can process 400,000 barrels a day.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency-says/",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Iran reports more tankers ablaze, claims full Hormuz control",
+    "direction": "Escalating",
+    "description": "The IRGC Navy said two tankers 'smuggling oil' on unauthorised routes exploded and caught fire early Wednesday, one near Oman's Musandam Peninsula and one in the western strait. Iran's regular navy separately said three tankers hit mines east of Hormuz with their tracking systems off. It is unclear whether the two reports overlap, and neither is independently confirmed. Army deputy Habibollah Sayyari said any vessel that ignores Iran's rules 'will suffer damage'.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Vance, Israeli security chief hold 3-hour Iran war talks",
+    "direction": "Escalating",
+    "description": "Vice President JD Vance met Israeli national security adviser Nitzan Alon in Cincinnati for three hours to discuss next steps in the Iran war, Axios reported. Envoy Steve Witkoff and Joint Chiefs vice chairman Gen. Christopher Mahoney also attended. US sources said Trump may resume major combat operations within weeks, though he told Axios last week he was in no hurry. A US official called the meeting routine.",
+    "source": "https://yalibnan.com/2026/12/30/vance-meets-israeli-security-chief-as-trump-weighs-next-move-in-iran/",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Trump: US 'on the one yard line' with Iran, blames Democrats",
+    "direction": "Neutral",
+    "description": "President Trump wrote on Truth Social that Iran is 'desperate to make a Deal' but is 'holding out' because of Democratic opposition at home. 'We are on the one yard line with Iran, their military is gone,' he said, claiming 'even a minor sign of Unity' between the parties would end the war immediately. Democrats take control of Congress on January 3. Iran said a day earlier that it will not talk until sanctions and the blockade end.",
+    "source": "https://www.yahoo.com/news/politics/articles/trump-claims-iran-desperate-deal-160446398.html",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Projectile hits tanker in Hormuz; another explodes off Iraq",
+    "direction": "Escalating",
+    "description": "An unknown projectile hit an inbound tanker in the Strait of Hormuz, UKMTO said in an alert at 20:30 UTC. At 10:55 UTC another projectile had exploded off the starboard side of a tanker 42 nautical miles south of Al Faw, Iraq. Both crews were safe and no pollution was reported. UKMTO did not name the ships or say who fired. Gulf News counted 11 UKMTO reports of tanker incidents around Hormuz in December.",
+    "source": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Iraqi PM meets Kataib Hezbollah chief; militia reaffirms arms pact",
+    "direction": "De-escalating",
+    "description": "Prime Minister Ali al-Zaidi met Kataib Hezbollah leader Abu Hussein al-Hamidawi in talks brokered by Badr leader Hadi al-Amiri. The militia reported 'positive outcomes' and restated its commitment to September's Sovereignty Document on non-state weapons, but did not explicitly promise to disarm. Zaidi's office did not comment. Sources told Reuters that Iran has increased cash and weapons deliveries to the group, including missile and drone components.",
+    "source": "https://www.thenationalnews.com/news/mena/2026/12/29/iraqi-pm-meets-kataib-hezbollah-chief-in-bid-to-defuse-stand-off-with-government/",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Iraq orders Nujaba militia units moved under state command",
+    "direction": "De-escalating",
+    "description": "Prime Minister Ali al-Zaidi ordered the 12th Brigade and the Baghdad Belt Operations Command separated from Harakat Hezbollah al-Nujaba and absorbed into the state's Popular Mobilization Forces, the Iraqi News Agency said. Nujaba, which the US lists as a terrorist organisation, has rejected disarmament. Zaidi gave a similar order for three Kataib Hezbollah brigades on December 15. Militias reportedly have until June 2027 to integrate or dissolve.",
+    "source": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php",
+    "actor": "Iraq"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Houthis claim 4 attacks on Saudi energy sites and Abha airport",
+    "direction": "Escalating",
+    "description": "Houthi spokesman Yahya Saree claimed attacks on energy storage sites in Najran and Jazan province, a Saudi Aramco pumping station east of Yanbu, and Abha International Airport. He called them retaliation for Saudi strikes on Yemen. Saudi Arabia has not confirmed them, though civil defence issued alerts in Jazan. A Houthi-run body also told ships to leave seven Saudi Red Sea ports, warning that Jeddah would become a 'theater of military operations'.",
+    "source": "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Iran warns South Korea over naval move toward Hormuz",
+    "direction": "Escalating",
+    "description": "Foreign Ministry spokesman Esmaeil Baghaei said South Korea's decision to extend its Cheonghae naval unit toward the Strait of Hormuz 'violates international law' and 'contributes to US belligerency'. 'The South Korean government will be held responsible for the consequences of this shortsighted decision,' he wrote on X. He did not say what those consequences would be. Seoul's parliament had approved the wider mission earlier that day.",
+    "source": "https://en.mehrnews.com/news/250468/Iran-slams-South-Korea-s-expanded-naval-mission-near-Hormuz",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Reuters: Israel told Trump in 2025 Iran sent drones to Cuba",
+    "direction": "Neutral",
+    "description": "Israel gave President Trump intelligence in summer 2025 alleging that Iran had supplied Cuba with drones that could be used against the US, Reuters reported, citing three sources. Two said Mar-a-Lago was named as a possible target. US intelligence shows Cuba sought Iranian technology but has not confirmed any deliveries or an Iranian attack plan, two other sources said. Reuters could not establish whether the claim influenced Monday's US strikes on Havana.",
+    "source": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Rights group: Iran executed 1,303 and arrested nearly 60,000 in 2026",
+    "direction": "Neutral",
+    "description": "Human Rights Activists said Iran executed 1,303 people in 2026 up to December 23, down 32% from 2025. They included 30 women, four people who were minors at the time of the alleged crime, and 41 people in protest-linked cases. It counted almost 60,000 political or civil arrests, up 1,232%, and at least 7,068 deaths in the protests of late December 2025 and January 2026. The group said its totals cover only cases it could verify.",
+    "source": "https://www.israelnationalnews.com/news/439860",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Reports: Beirut blasts came from Hezbollah drone factory",
+    "direction": "Neutral",
+    "description": "Fox News cited two regional intelligence sources blaming the December 27-28 blasts in Beirut's southern suburbs on 'a malfunction involving munitions at a Hezbollah drone manufacturing facility'. An unnamed source told AFP that Hezbollah suspects Israeli sabotage at a building housing a shoe factory beside a drone facility. Israel denies any strike. Hezbollah has sealed off the site, and a judicial source said army explosives experts have not been able to inspect it.",
+    "source": "https://www.timesofisrael.com/beirut-explosion-that-hezbollah-blamed-on-shoe-factory-was-actually-drone-factory-blast-reports/",
+    "actor": "Lebanon"
+  },
+  {
     "date": "2026-12-29",
     "title": "South Korea's parliament widens naval mission toward Hormuz",
     "direction": "Neutral",
@@ -14,6 +110,30 @@
     "description": "A New York Times investigation found that Iran opened new smuggling routes to Hezbollah through Iraq and Syria after Assad's fall cut the old corridor. Weapons were taken apart and moved into Syria in Iraqi trucks and oil tankers, and two Lebanese officials said the cargo was mainly first-person-view drones. Hezbollah also reportedly recruited at least several hundred former Assad security personnel. Its media office called the findings 'baseless allegations'.",
     "source": "https://www.jpost.com/middle-east/article-919652",
     "actor": "Iran|Lebanon"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Houthis say Saudi strike on Mocha kills 37",
+    "direction": "Escalating",
+    "description": "An air strike on the Houthi-held Red Sea port of Mocha killed 37 people and wounded 12, the Houthi-run health ministry said on Tuesday, with others still missing. The Houthis blamed Saudi Arabia and said the strike hit coastal workers, then rescuers. An official in Yemen's Saudi-backed government denied targeting civilians: 'We are targeting groups of armed Houthis.' Reuters could not verify the toll, and Saudi Arabia did not immediately comment.",
+    "source": "https://srnnews.com/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha/",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Yemen army claims 260 Houthis killed in Taiz fighting",
+    "direction": "Escalating",
+    "description": "Yemen's Saudi-backed army said it repelled a Houthi assault east of Taiz city on Monday, and claimed at least 260 Houthi fighters killed and more than 400 wounded in ground fighting and over 47 air raids. A separate army statement gave 160 dead and 370 wounded. Neither figure is independently verified, and the Houthis did not immediately comment on the toll. The army reported no captured ground.",
+    "source": "https://aa.com.tr/en/middle-east/yemeni-army-says-at-least-260-houthi-fighters-killed-in-taiz/4174323",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Monitor: 53 loaded Iranian oil tankers stuck behind US blockade",
+    "direction": "Neutral",
+    "description": "United Against Nuclear Iran counted at least 53 tankers loaded with Iranian oil or petroleum products off Iran's coast, unchanged in five days. It has tracked no Iranian crude tanker getting past US enforcement in the Gulf of Oman since July 12, though about 11 small LPG and fuel oil tankers have. The International Maritime Organization has confirmed 187 shipping incidents and 32 seafarers killed since the war began.",
+    "source": "https://www.iranintl.com/en/202612298442",
+    "actor": "US|Iran"
   },
   {
     "date": "2026-12-28",
