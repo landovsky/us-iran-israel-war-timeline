@@ -1,5 +1,109 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Iran says 7 more tankers hit mines near Hormuz overnight",
+    "direction": "Escalating",
+    "description": "Iran's military said seven oil tankers hit naval mines and caught fire east of the Strait of Hormuz, starting at about 20:00 UTC on Wednesday. It said they had entered a restricted area without coordinating with Iranian forces, and put the two-night total at 13 vessels. It gave no ship names, damage details or casualties. Reuters could not verify the claim.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "UNIFIL mandate ends after 48 years in Lebanon",
+    "direction": "Neutral",
+    "description": "The mandate of the UN peacekeeping force in Lebanon, first deployed in 1978, expires on Thursday. About 7,500 personnel begin a withdrawal, with limited tasks such as mine clearance and army liaison allowed until the end of 2027. Secretary-General Antonio Guterres said the force 'saved countless lives'. He called for Israeli forces to leave all areas north of the Blue Line and for 'the disarmament of all armed groups'.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/guterres-praises-un-force-in-lebanon-as-its-withdrawal-commences/",
+    "actor": "Lebanon|Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "IDF counts 10,800 strikes on Iran, 11,700 Hezbollah targets in 2026",
+    "direction": "Neutral",
+    "description": "The IDF's year-end summary counts more than 10,800 strikes on over 4,000 targets in Iran, flown in more than 8,500 missions, and 250 air defence systems destroyed. It says about 570 Iranian missile launches and 2,640 Hezbollah rockets entered Israeli territory. In Lebanon it reports hitting more than 11,700 Hezbollah targets. The figures are the military's own.",
+    "source": "https://www.jpost.com/israel-news/defense-news/article-919881",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Trump convenes war cabinet on new Iran strikes; no decision",
+    "direction": "Escalating",
+    "description": "President Trump met Vance, Rubio, Hegseth, Bessent, Gen. Dan Caine and CIA director John Ratcliffe at Mar-a-Lago to discuss renewed strikes on Iran. 'He hasn't made a decision yet,' a US official told Axios. The Wall Street Journal said aides are split between limited strikes plus the blockade and a return to major combat. The New York Times said Bessent raised energy price risks and Vance political costs, and that Israel has raised its military readiness.",
+    "source": "https://www.iranintl.com/en/202612311624",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Saudi-led coalition intercepts Houthi missile headed for Riyadh",
+    "direction": "Escalating",
+    "description": "The Saudi-led coalition said it intercepted a Houthi ballistic missile fired toward Riyadh. An AFP journalist heard an explosion in the capital late on Wednesday UTC, after a brief alert for people near the 54-storey Majdoul Tower. The Houthis had earlier named the tower as a target and told people to leave. No casualties were reported.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/explosion-heard-in-saudi-capital-after-aerial-threat-alert/",
+    "actor": "Other|Saudi Arabia"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Israeli drone hits bus in Tripoli; Lebanese army finds no weapons",
+    "direction": "Escalating",
+    "description": "An Israeli drone fired three missiles at a Syrian-registered bus on the Beddawi highway in Tripoli, the first Israeli strike in northern Lebanon since the June ceasefire. The IDF said the bus carried weapons from Syria for Hezbollah, which called the claim 'false and baseless'. Lebanon's army said an initial inspection 'showed no weapons or munitions inside'. No one was hurt, and troops detained two Syrians who had fled the bus.",
+    "source": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Missile hits Taiz neighbourhood, killing 1 and wounding 52",
+    "direction": "Escalating",
+    "description": "A missile hit the Umm al-Qura neighbourhood of the besieged Yemeni city of Taiz, killing at least one person and wounding 52, the governorate's Siege Affairs Office said. The injured were aged 3 to 75. Local authorities blamed the Houthis, who have not claimed the attack. Yemeni government forces reported more than 48 air strikes on Houthi positions across the governorate the same day.",
+    "source": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Houthis claim strikes on Riyadh power station, Jeddah and Jizan ports",
+    "direction": "Escalating",
+    "description": "The Houthis claimed attacks on a Riyadh power station, Jeddah Port, Jizan Economic Port and Abha International Airport, their second set of four claimed strikes in two days. 'We will continue our military operations deep inside Saudi,' the group said, calling it 'a siege for a siege'. Saudi Arabia did not immediately confirm any of the four attacks.",
+    "source": "https://www.jpost.com/middle-east/article-919848",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Iran blames Israel for killing alleged chemical weapons chief",
+    "direction": "Escalating",
+    "description": "Iran blamed Israel for the first time for the December 20 car bombing west of Tehran that killed Reza Shahrabi Farahani and Ali-Asghar Abhari. The semi-official Tasnim agency attributed it to the 'Zionist regime', calling Farahani an engineer and Abhari a scientist working for the Basij. Axios had reported that Farahani ran Iran's chemical weapons programme, which Tehran denies having. No one has claimed the attack.",
+    "source": "https://www.timesofisrael.com/iran-accuses-israel-of-assassinating-its-reported-chemical-weapons-program-chief/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Washington Post: Iran kept over 70% of missiles after US-Israeli strikes",
+    "direction": "Neutral",
+    "description": "The Washington Post reported that a classified US assessment, made in the weeks after the April ceasefire, found Iran had kept more than 70% of its prewar missiles and mobile launchers. Defense Secretary Pete Hegseth had called the programme 'functionally destroyed' that month. A US official said Iran now appears to make 'hundreds of Shaheds a month'. The Pentagon puts US losses at 25 dead and 888 wounded, and denied that Hegseth minimised risks.",
+    "source": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/",
+    "actor": "US|Iran"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "NYT: Iran hit up to 30 ships in a week despite US strikes",
+    "direction": "Escalating",
+    "description": "Iran hit up to five vessels in a day and 30 in a week during December, the New York Times reported, citing US officials. They said a month of US strikes had not slowed the attacks, and that US forces intercept about 12 Iranian drones a day over the Strait of Hormuz. They also put US losses since February 28 at more than 70 drones, including at least 51 MQ-9 Reapers.",
+    "source": "https://www.seattletimes.com/nation-world/trump-weighing-new-round-of-major-strikes-against-iran/",
+    "actor": "Iran|US"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "US Treasury: 319 Iran-linked targets sanctioned since August",
+    "direction": "Escalating",
+    "description": "The US Treasury's year-end review said it has sanctioned more than 319 Iran-linked targets, including 33 vessels, since Operation Economic Outcast began in August. It claimed that 'Iran has not loaded any crude oil onto vessels since August 25, 2026'. It also said the UAE, Oman, Georgia and Azerbaijan have banned Iranian airlines, and that Turkey and Thailand have stopped Mahan Air flights.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Four Iraqi militias pledge to follow state arms-control pact",
+    "direction": "De-escalating",
+    "description": "Prime Minister Ali al-Zaidi welcomed separate pledges by Kataib Hezbollah, Harakat al-Nujaba, Ansar Allah al-Awfiya and Kataib Sayyid al-Shuhada to abide by September's Sovereignty Document. It puts weapons under state control by June 30, 2027. His military spokesman said Kataib Hezbollah and Nujaba brigades in the Popular Mobilization Forces have been detached from the two groups. Kataib Hezbollah has not explicitly promised to disarm.",
+    "source": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/",
+    "actor": "Iraq"
+  },
+  {
     "date": "2026-12-30",
     "title": "Projectile hits tanker at Saudi Arabia's Jazan refinery",
     "direction": "Escalating",
@@ -14,6 +118,14 @@
     "description": "The IRGC Navy said two tankers 'smuggling oil' on unauthorised routes exploded and caught fire early Wednesday, one near Oman's Musandam Peninsula and one in the western strait. Iran's regular navy separately said three tankers hit mines east of Hormuz with their tracking systems off. It is unclear whether the two reports overlap, and neither is independently confirmed. Army deputy Habibollah Sayyari said any vessel that ignores Iran's rules 'will suffer damage'.",
     "source": "https://www.iranintl.com/en/liveblog/202612267802",
     "actor": "Iran"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Bessent says US stranded IRGC-linked travellers in Phuket",
+    "direction": "Escalating",
+    "description": "Treasury Secretary Scott Bessent said IRGC members, relatives and 'collaborators' were stuck in Phuket after the US and Thailand grounded their flights. 'Every Iranian traveling outside the Islamic Republic should expect this to happen to them,' he wrote on X. He gave no evidence of how many passengers had IRGC ties. Iran's state broadcaster mocked him for presenting 'shorts-wearing men and unveiled women as IRGC agents'.",
+    "source": "https://www.timesofisrael.com/us-claims-to-strand-vacationing-members-of-irans-revolutionary-guard-in-thailand/",
+    "actor": "US"
   },
   {
     "date": "2026-12-29",
