@@ -1,5 +1,133 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Iranian MP: nuclear work moved to safer sites after strikes",
+    "direction": "Escalating",
+    "description": "Fathollah Tavassoli, spokesman for the Iranian parliament's economic committee, said work at bombed nuclear sites has been relocated and that 'activities are being pursued in safer locations'. He did not say where, or what kind of work it is. He also said missile and drone production continues despite sanctions and the US naval blockade.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802#202701010328",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "UAE adviser urges Iran to show 'flexibility and realism'",
+    "direction": "De-escalating",
+    "description": "UAE presidential adviser Anwar Gargash wrote on X that diplomacy is still the best way to settle the crisis with Iran, and that 'flexibility and realism are among the most important elements of its success'. He said attacks on tankers, commercial ships, civilian sites and neighbouring states had solved nothing. He also criticised insisting on conditions that are hard to meet.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/senior-uae-official-diplomacy-with-iran-is-still-best-path-to-reaching-a-solution/",
+    "actor": "UAE"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Trump: 'Nothing imminent, but Iran is misbehaving'",
+    "direction": "Neutral",
+    "description": "President Trump told reporters at Mar-a-Lago on New Year's Eve that no strike on Iran was imminent, a day after reviewing options with his security team. He added: 'I wouldn't tell you if I was going to be doing it.' Earlier that day he discussed de-escalation and freedom of navigation by phone with Qatar's emir, Sheikh Tamim bin Hamad Al Thani.",
+    "source": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Araghchi: Iran 'more ready than any time before' for war",
+    "direction": "Escalating",
+    "description": "Foreign Minister Abbas Araghchi spoke at the destroyed school in Minab where 175 children and teachers died at the start of the war. 'Do not threaten us. We are ready for war, more ready than any time before,' he said, warning that 'the whole region should be careful'. Army spokesman Mohammad Akraminia ruled out a limited war and promised an 'immediate and unlimited response' to any attack.",
+    "source": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Iran to host regional talks; 5 foreign ministers expected Sunday",
+    "direction": "De-escalating",
+    "description": "Foreign Ministry spokesman Esmaeil Baghaei said Tehran will host regional countries for security talks in the coming days. Axios, citing two Arab officials, reported that the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to arrive on Sunday, January 3, to discuss the US-Iran deadlock. Baghaei said Iran prefers diplomacy but will not 'beg'.",
+    "source": "https://report.az/en/region/five-foreign-ministers-to-visit-tehran-for-talks-on-us-iran-deadlock",
+    "actor": "Iran|Qatar|Turkey|Saudi Arabia|Pakistan|Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Blasts reported near Bandar Abbas and Qeshm; US denies strikes",
+    "direction": "Neutral",
+    "description": "Iranian state media reported explosions around Bandar Abbas and Qeshm Island shortly before midnight UTC. A US official said: 'Fake news. No US strikes.' The Hormozgan governor's office said Bandar Abbas airport 'has not been hit in any way', and officials told Fars the blasts were at sea. The IRGC Navy had reportedly warned residents of 'controlled explosions' that day, but the cause is unconfirmed.",
+    "source": "https://horseedmedia.net/en/us-iran-deny-strikes-bandar-abbas/429900/",
+    "actor": "Iran|US"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "3 crew missing after projectile hits supertanker Al Faya",
+    "direction": "Escalating",
+    "description": "A projectile hit the Liberia-flagged crude carrier Al Faya near the Strait of Hormuz as it headed for Fujairah, leaving three crew missing, two of them Indian. Indian Shipping Minister Sarbananda Sonowal said the rest of the crew, including 11 other Indians, stayed on board while teams fought a fire and searched. No one has been named as responsible.",
+    "source": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Projectile causes blast on tanker off Sohar, Oman",
+    "direction": "Escalating",
+    "description": "A tanker reported an explosion on its port side from an unknown projectile 9 nautical miles north of Sohar at 22:56 UTC, UKMTO said. It reported no casualties, and the damage was not known. UKMTO did not name the ship or say who fired. The US-led Joint Maritime Information Center has counted 22 vessels attacked around Hormuz in December.",
+    "source": "https://www.defconlevel.com/alert/2027-01-01-tanker-reports-explosion-from-unknown-projectile-north-of-sohar-oman",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Coalition clears 26 drifting mines in Red Sea, blames Houthis",
+    "direction": "Escalating",
+    "description": "The Saudi-led coalition said it removed 26 drifting naval mines from shipping routes in the southern Red Sea and accused the Houthis of laying them, calling it 'maritime terrorism'. Yemeni government forces separately reported four mines on an island near Midi, which may be part of the 26. The claim has not been independently confirmed.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthis-have-begun-laying-naval-mines-in-southern-red-sea/",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Coalition downs Houthi cruise missile, 2 drones and bomb boat",
+    "direction": "Escalating",
+    "description": "Saudi-led coalition spokesman Maj. Gen. Turki al-Maliki said forces destroyed a Houthi cruise missile and a drone aimed at the Riyadh region, a second drone heading for western Saudi Arabia, and an explosives-laden boat in the southern Red Sea. He gave no information on casualties or damage. It was the second day running that the coalition reported stopping a missile aimed at Riyadh.",
+    "source": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Yemen army claims 764 strikes, 498 Houthi casualties",
+    "direction": "Escalating",
+    "description": "Yemen's Saudi-backed army said it carried out 764 strikes on Houthi positions over several hours, including 210 air strikes and 487 artillery strikes. It claimed 498 fighters killed or wounded, 395 of them in Taiz, where it said it stopped an attack on the eastern front. The figures are the army's own and do not separate dead from wounded.",
+    "source": "https://www.arabnews.pk/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3011602",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Pezeshkian: Iran can no longer sell oil; rial passes 3 million",
+    "direction": "Neutral",
+    "description": "President Masoud Pezeshkian told business leaders in Gilan that Iran has gone from selling 1.75 million barrels of oil a day to none: 'They blocked our access.' He said gasoline cannot be imported even when there is money for it. The open-market rate reached about 3.01 million rials to the dollar. He also said Washington rejected an understanding he had reached with French President Macron in New York.",
+    "source": "https://www.iranintl.com/en/202612315202",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Brent jumps 7% to $90.33, ending 2026 up 48%",
+    "direction": "Neutral",
+    "description": "Brent crude settled at $90.33 a barrel, up 7% on the day, after reports that Trump was weighing major new strikes on Iran. US crude closed at $80.87. Brent gained 48% in 2026 and US crude nearly 41%, its biggest annual rise since 2021. Both remain well below their wartime peaks above $100.",
+    "source": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "actor": "Other"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "US says it seized $475 million in Iranian crypto in 2026",
+    "direction": "Escalating",
+    "description": "US Central Command said the US seized nearly $475 million in cryptocurrency tied to Iran's central bank in 2026: $350 million frozen in October and $125 million in the past two months. The money is to go to more than 1,300 Americans, including troops, contractors and families of the dead, who won court judgments over attacks in Iraq and Afghanistan from 2003 to 2019.",
+    "source": "https://gulfnews.com/world/mena/475-million-in-iran-linked-cryptocurrency-seized-funds-used-to-compensate-attack-victims-us-1.500802164",
+    "actor": "US"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Think tank: Iran blocks aircraft landings at Pickaxe Mountain",
+    "direction": "Neutral",
+    "description": "The Institute for Science and International Security said satellite images from December 5 to 21 show new defences at the underground Pickaxe Mountain site near Natanz, meant to hinder a special forces raid. Reuters described them as dirt piles that could stop troop aircraft landing. Former US officials told the Washington Post that even the strongest US conventional bombs may not destroy the site. Trump said on Monday he was considering attacking it.",
+    "source": "https://www.iranintl.com/en/202701012537",
+    "actor": "Iran"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "NYT: Iran probes whether late Khamenei adviser Shamkhani was a spy",
+    "direction": "Neutral",
+    "description": "Iran has quietly opened an inquiry into whether Adm. Ali Shamkhani spied for its enemies, the New York Times reported, citing a senior official and an IRGC member. Shamkhani reportedly convened the February 28 meeting where he and Supreme Leader Ali Khamenei were killed, overruling warnings that it was too dangerous. Members of Khamenei's guard unit, including its commander, have been detained. No finding against Shamkhani was reported.",
+    "source": "https://www.timesofisrael.com/iran-probing-whether-khamenei-adviser-was-spy-in-lead-up-to-us-israeli-strikes-nyt/",
+    "actor": "Iran"
+  },
+  {
     "date": "2026-12-31",
     "title": "Iran says 7 more tankers hit mines near Hormuz overnight",
     "direction": "Escalating",
@@ -21,6 +149,22 @@
     "direction": "Neutral",
     "description": "The IDF's year-end summary counts more than 10,800 strikes on over 4,000 targets in Iran, flown in more than 8,500 missions, and 250 air defence systems destroyed. It says about 570 Iranian missile launches and 2,640 Hezbollah rockets entered Israeli territory. In Lebanon it reports hitting more than 11,700 Hezbollah targets. The figures are the military's own.",
     "source": "https://www.jpost.com/israel-news/defense-news/article-919881",
+    "actor": "Israel"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Houthis say Saudi strike kills 12 in Dhalea",
+    "direction": "Escalating",
+    "description": "The Houthi-run health ministry said a Saudi air strike killed 12 people in Yemen's Al-Dhalea governorate. Houthi-run Saba news agency placed it in the Qa'atabah district. Videos on social media showed a burning car. Saudi Arabia had not commented when Reuters reported the claim, and the toll has not been independently confirmed.",
+    "source": "https://www.usnews.com/news/world/articles/2026-12-30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "IDF bombs Hezbollah tunnel shaft beside mosque in Zibqin",
+    "direction": "Escalating",
+    "description": "The IDF said an air strike destroyed an underground Hezbollah shaft in the Zibqin area of southern Lebanon, 'in a civilian area and adjacent to a mosque'. It said Hezbollah had used the site against Israeli troops. The report gave no casualties and did not say whether the mosque was damaged. The IDF had blown up five tunnels in the nearby Zibqin Valley days earlier.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-and-destroyed-hezbollah-tunnel-next-to-mosque-in-south-lebanon/",
     "actor": "Israel"
   },
   {
