@@ -1,5 +1,189 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "IRGC bans tankers from Gulf terminals, threatens to hit violators",
+    "direction": "Escalating",
+    "description": "The IRGC barred oil tankers from docking at terminals in the Persian Gulf and Gulf of Oman from 13:30 UTC on Saturday. 'Any oil terminal that violates this ban will be a legitimate target for us,' it said, accusing the US and Israel of hitting bridges and electricity substations. Trump had warned that attacks on regional energy sites would bring the destruction of Iran's own energy infrastructure.",
+    "source": "https://www.iranintl.com/en/liveblog/202612267802",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iran fires missiles at Gulf states and Jordan hosting US forces",
+    "direction": "Escalating",
+    "description": "Saudi Arabia said it shot down five ballistic missiles heading for Al-Kharj, home to Prince Sultan Air Base, and reserved the right to respond. Jordan said it destroyed seven. Kuwait, Bahrain and Qatar also reported intercepting attacks, and a drone damaged a facility in an industrial area southwest of Doha without injuring anyone. The IRGC said it was targeting US bases.",
+    "source": "https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Interception debris kills Indian national in Dubai",
+    "direction": "Escalating",
+    "description": "Debris from an air defence interception hit a building in Dubai's Nad Al Sheba area, killing an Indian national and injuring two other people, the Dubai Media Office said. In Sweihan, Abu Dhabi, falling debris slightly injured a Nepali national. Iran's army separately claimed a large drone attack on the UAE's Al Minhad air base.",
+    "source": "https://www.24newshd.tv/02-Jan-2027/iran-forces-retaliate-dozens-killed-new-us-israeli-air-attacks",
+    "actor": "Iran|UAE"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iran fires missile salvos at Israel; man seriously hurt in Jerusalem",
+    "direction": "Escalating",
+    "description": "Iran fired repeated ballistic missile salvos at Israel, with about 30 launches reported in the first hours. Falling fragments seriously injured a 64-year-old man in Silwan, East Jerusalem. Medics had earlier taken 17 people to hospital with minor injuries suffered on the way to shelters. The IRGC claimed to have destroyed the Defence Ministry and two bases, which Israel has not confirmed.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/man-seriously-injured-in-east-jerusalem-after-iranian-missile-attack/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iranian media: Saeed Jalili killed with family members",
+    "direction": "Escalating",
+    "description": "Tasnim reported that Saeed Jalili, an adviser to the supreme leader and former chief nuclear negotiator, died in the US-Israeli strikes along with his wife and son. A later Tasnim account reportedly said his wife survived. Jalili lost the 2024 presidential run-off to Masoud Pezeshkian and opposed a deal with the US. Mehr and Raja News said Ali Bagheri Kani, deputy secretary of the Supreme National Security Council, was also killed.",
+    "source": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Trump: '50-50, maybe 70-30' that Khamenei is dead; no deal sought",
+    "direction": "Escalating",
+    "description": "President Trump put the odds that Supreme Leader Mojtaba Khamenei and IRGC chief Ahmad Vahidi were killed at '50-50, maybe 70-30'. Iran has not commented on either man's condition. 'I'm not really looking for negotiations. We're not looking for a deal,' Trump said, adding that the operation is 'going to go on a long time, whatever it takes'.",
+    "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "actor": "US"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iran reports 13 dead in Fars, 4 in Bandar Abbas",
+    "direction": "Escalating",
+    "description": "Deputy governor Ahmad Ahmadizadeh said strikes killed 13 people and wounded more than 20 in Fars province. State TV reported four dead in Bandar Abbas: two women, a teenage boy and a one-year-old girl. Tolls for Mashhad conflict, and Iran has given no national figure. The Red Crescent said at least 28 of 31 provinces had been hit.",
+    "source": "https://www.24newshd.tv/02-Jan-2027/iran-forces-retaliate-dozens-killed-new-us-israeli-air-attacks",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iran says Fordow was hit; no rise in off-site radiation",
+    "direction": "Escalating",
+    "description": "Iran's nuclear regulator told the IAEA that the underground Fordow enrichment plant was hit by air and missile attacks early on Saturday, and that radiation outside the site had not risen. No independent damage assessment is available. Israel's Channel 12 said the US also hit Pickaxe Mountain near Natanz, but Trump's later remarks cast doubt on that.",
+    "source": "https://www.iranintl.com/en/liveblog/202701023937",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Strikes on Iraqi militia bases kill at least 10",
+    "direction": "Escalating",
+    "description": "Iraq's Popular Mobilization Forces said strikes killed 10 of its fighters and wounded 10: four in Baghdad, three in Karbala, two in al-Qaim and one at Kilo 160. The strikes coincided with the US-Israeli attack on Iran, but no one has claimed them. Iraq closed its airspace for 24 hours.",
+    "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "actor": "Other|Iraq"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Air strikes on Iraqi army base in Anbar kill 3 soldiers",
+    "direction": "Escalating",
+    "description": "Three air strikes around dawn killed three Iraqi soldiers and wounded 14 at a 19th Brigade company headquarters in the Rutba district, the Defense Ministry said. It called the attack 'a flagrant violation' of Iraqi sovereignty but did not say who carried it out.",
+    "source": "https://thenewregion.com/posts/7605",
+    "actor": "Other|Iraq"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Missile alert at RAF Akrotiri as 3 Iranian missiles fly west",
+    "direction": "Escalating",
+    "description": "Sirens sounded at Britain's Akrotiri base in Cyprus, and Limassol residents were told to shelter for about 20 minutes. Cypriot Defence Ministry sources told local media that three Iranian missiles had headed toward the Mediterranean, with two falling in the sea and one intercepted. They said it was not established that Cyprus was the target.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-launches-missiles-toward-cyprus-triggering-alerts-at-british-airbase/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "IRGC claims it destroyed US Fifth Fleet sites in Bahrain",
+    "direction": "Escalating",
+    "description": "The IRGC said it destroyed communications and support infrastructure of the US Fifth Fleet in Bahrain, and radar and satellite communications sites in Oman. Bahrain, Oman and the US had not confirmed the claim. US embassy staff in Bahrain, Israel and Oman were told to shelter in place.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/irgc-says-it-destroyed-us-fifth-fleet-infrastructure-in-bahrain-no-confirmation/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Iran seeks emergency UN Security Council meeting",
+    "direction": "Neutral",
+    "description": "Iran asked the UN Security Council for an emergency meeting over what it called 'this aggression and flagrant breach of the peace'. The letter went to the Council president and to Catherine Pollard, who became caretaker secretary-general on Friday. No session had been announced.",
+    "source": "https://www.clickondetroit.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/",
+    "actor": "Iran"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Qatar urges de-escalation, offers to keep mediating",
+    "direction": "De-escalating",
+    "description": "Qatar's Foreign Ministry called for immediate de-escalation, saying 'any further escalation serves the interests of no party', and offered to keep mediating with Pakistan and others. Axios reported that Qatari appeals had earlier persuaded Trump to hold off on strikes. Qatar came under Iranian attack the same morning.",
+    "source": "https://www.iranintl.com/en/liveblog/202701023937",
+    "actor": "Qatar"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Lebanon's president warns against being drawn into Iran war",
+    "direction": "De-escalating",
+    "description": "President Joseph Aoun said 'Lebanon must not once again pay the price for other people's wars' and rejected any 'adventure' that would endanger the country, without naming Hezbollah. He also condemned Iran's attacks on Gulf states, Iraq and Jordan. The IDF has threatened a heavy response if Hezbollah joins in.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/in-apparent-warning-to-hezbollah-aoun-urges-lebanon-be-kept-out-of-iran-war/",
+    "actor": "Lebanon"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "US and Israel resume major strikes on Iran",
+    "direction": "Escalating",
+    "description": "The US and Israel launched a joint air campaign late on Friday UTC, ending a months-long lull in major combat. Explosions were reported in Mashhad, Tehran, Karaj, Qom and other cities. Israel said it hit commanders, missile launch sites and air defences; US officials also cited nuclear and suspected chemical weapons sites. Trump said 'the long wait is over', while Prime Minister Gadi Eisenkot warned of a 'prolonged effort'.",
+    "source": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+    "actor": "US|Israel"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Israel strikes Mashhad bunker in bid to kill Mojtaba Khamenei",
+    "direction": "Escalating",
+    "description": "The opening wave hit a bunker in Mashhad where Supreme Leader Mojtaba Khamenei was the target, Axios reported, citing three sources. Iranian officials told the New York Times that IRGC chief Ahmad Vahidi was with him. The fate of both is unknown. The homes of Vice President Mohammad Reza Aref and Speaker Mohammad Bagher Ghalibaf were also reportedly targeted.",
+    "source": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+    "actor": "Israel"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "US drops 'Mother of All Bombs' on IRGC's Farsi Island",
+    "direction": "Escalating",
+    "description": "US Central Command said it dropped a GBU-43/B bomb on an island used by the IRGC in the first hour of the operation. Analysts identified it as Farsi Island in the northern Persian Gulf. It is the weapon's first use in this war and its second known use in combat, after Afghanistan in 2017. It carries more than 18,000 pounds of explosive.",
+    "source": "https://twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
+    "actor": "US"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "US releases Iran chemical weapons file; CNN: no imminent threat",
+    "direction": "Neutral",
+    "description": "The White House released a declassified assessment that Iran 'will likely have enough material to arm at least one missile' with a chemical or biological agent 'in the next few weeks'. Two sources told CNN that Iran wants to use chemical weapons on US and Israeli targets, but that intelligence shows no imminent attack. Iran denies developing such weapons.",
+    "source": "https://sg.news.yahoo.com/iran-developing-chemical-weapons-wants-033037792.html",
+    "actor": "US"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Democrats plan House vote to end Iran war within 100 hours",
+    "direction": "De-escalating",
+    "description": "Democrats, who take control of Congress on Sunday, plan a House vote on an Iran war powers resolution in the new Congress's first 100 hours. The text would 'direct the removal of United States Armed Forces from all hostilities' against Iran. Earlier war powers measures passed both chambers, but none reached Trump's desk.",
+    "source": "https://www.news4jax.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
+    "actor": "US"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "US presses mediators to skip Sunday's Tehran summit",
+    "direction": "Escalating",
+    "description": "An Arab diplomat told the Times of Israel that Washington was pressing Qatar, Turkey, Saudi Arabia, Egypt and Pakistan not to send their foreign ministers to Tehran on Sunday. Their presence would have made a major strike harder. The US and Israeli attack began a few hours after the report.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/us-pressuring-muslim-mediating-countries-not-to-hold-sunday-summit-in-iran-diplomat/",
+    "actor": "US"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Houthis say Saudi strike kills 11 at cement factory housing",
+    "direction": "Escalating",
+    "description": "Houthi-run Al Masirah TV said a Saudi air strike on housing at a cement factory north of Sanaa killed 11 people and wounded 17. It did not say whether the dead were civilians. Saudi Arabia had not commented when Reuters reported the claim.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/yemens-houthi-run-tv-says-11-killed-in-saudi-airstrike-north-of-sanaa/",
+    "actor": "Saudi Arabia|Other"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Iran arrests 33 in Saveh ahead of crackdown anniversary",
+    "direction": "Escalating",
+    "description": "Iranian state media said 33 people were arrested in Saveh, Markazi province, over alleged links to last January's anti-government protests. The IRGC plans exercises in Tehran's public squares on January 6-9, covering the January 8-9 anniversary of the deadliest crackdown. Families in Karaj were told cemeteries will be closed on both days.",
+    "source": "https://www.timesofisrael.com/liveblog_entry/iran-arrests-dozens-over-alleged-links-to-anti-government-protests/",
+    "actor": "Iran"
+  },
+  {
     "date": "2027-01-01",
     "title": "Iranian MP: nuclear work moved to safer sites after strikes",
     "direction": "Escalating",
